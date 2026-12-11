@@ -1,0 +1,89 @@
+# Balanced
+
+> Balanced picks weights whose prices add up to the balance left on your account, so it ends at exactly 0. Help, privacy and support.
+
+Leftover cents on your account? Type your balance and Balanced picks weights whose prices add up to it. When the two duck beaks on the scale line up, your balance ends at exactly 0.
+
+## How it works
+1. Type the balance left on your account.
+2. Balanced puts weights on the scale whose prices add up to that balance. You see every price before you buy.
+3. Buy the weights. Your balance is 0, and the weights are yours to use in the puzzles.
+
+No ads, no sign-up, no tracking. Prices are shown in your local currency.
+
+## Questions
+### Why exactly 0?
+To change your account's country or region, the balance often has to be exactly 0. Even a few cents left can block the change. Balanced plans for 0, not for close to 0.
+
+### What if no weights add up to my exact balance?
+Then Balanced uses the next heavier option and shows up front how much will come from your card. You see it all on one screen before you buy, and nothing is charged until you confirm.
+
+### What about tax in the US and Canada?
+There, tax is added at checkout and the exact amount is not known beforehand. So Balanced shows the smallest weight that covers your balance plus tax, and your card pays the rest. The screen tells you this before you buy.
+
+### How do I ask for a refund?
+Purchases are handled by your phone's in-app purchase system, not by us, so we cannot see or refund them. Open the purchase history of your account, find the purchase and report a problem there.
+
+### What are the weights for?
+Use them in the daily scale puzzle and in 30 hand-made puzzles, next to the free weights. A weight is used up when you solve a puzzle with it. Every puzzle can also be solved without bought weights. They are kept on this device.
+
+### Which countries does it work in?
+Balanced works wherever your store offers it, in 50 languages. Prices come from your own store in your local currency, so the plan always matches the balance you see.
+
+## Pages
+- [Help (English)](https://balancedzero.com/en-US/index.html)
+- [Support](https://balancedzero.com/en-US/support.html)
+- [Privacy](https://balancedzero.com/en-US/privacy.html)
+- [Download on the store](https://apps.apple.com/app/id6843464485)
+
+## Languages
+- [English (US)](https://balancedzero.com/en-US/index.html)
+- [العربية](https://balancedzero.com/ar-SA/index.html)
+- [বাংলা](https://balancedzero.com/bn-BD/index.html)
+- [Català](https://balancedzero.com/ca/index.html)
+- [Čeština](https://balancedzero.com/cs/index.html)
+- [Dansk](https://balancedzero.com/da/index.html)
+- [Deutsch](https://balancedzero.com/de-DE/index.html)
+- [Ελληνικά](https://balancedzero.com/el/index.html)
+- [English (Australia)](https://balancedzero.com/en-AU/index.html)
+- [English (Canada)](https://balancedzero.com/en-CA/index.html)
+- [English (UK)](https://balancedzero.com/en-GB/index.html)
+- [Español (España)](https://balancedzero.com/es-ES/index.html)
+- [Español (México)](https://balancedzero.com/es-MX/index.html)
+- [Suomi](https://balancedzero.com/fi/index.html)
+- [Français (Canada)](https://balancedzero.com/fr-CA/index.html)
+- [Français](https://balancedzero.com/fr-FR/index.html)
+- [ગુજરાતી](https://balancedzero.com/gu-IN/index.html)
+- [עברית](https://balancedzero.com/he/index.html)
+- [हिन्दी](https://balancedzero.com/hi/index.html)
+- [Hrvatski](https://balancedzero.com/hr/index.html)
+- [Magyar](https://balancedzero.com/hu/index.html)
+- [Bahasa Indonesia](https://balancedzero.com/id/index.html)
+- [Italiano](https://balancedzero.com/it/index.html)
+- [日本語](https://balancedzero.com/ja/index.html)
+- [ಕನ್ನಡ](https://balancedzero.com/kn-IN/index.html)
+- [한국어](https://balancedzero.com/ko/index.html)
+- [മലയാളം](https://balancedzero.com/ml-IN/index.html)
+- [मराठी](https://balancedzero.com/mr-IN/index.html)
+- [Bahasa Melayu](https://balancedzero.com/ms/index.html)
+- [Nederlands](https://balancedzero.com/nl-NL/index.html)
+- [Norsk](https://balancedzero.com/no/index.html)
+- [ଓଡ଼ିଆ](https://balancedzero.com/or-IN/index.html)
+- [ਪੰਜਾਬੀ](https://balancedzero.com/pa-IN/index.html)
+- [Polski](https://balancedzero.com/pl/index.html)
+- [Português (Brasil)](https://balancedzero.com/pt-BR/index.html)
+- [Português (Portugal)](https://balancedzero.com/pt-PT/index.html)
+- [Română](https://balancedzero.com/ro/index.html)
+- [Русский](https://balancedzero.com/ru/index.html)
+- [Slovenčina](https://balancedzero.com/sk/index.html)
+- [Slovenščina](https://balancedzero.com/sl-SI/index.html)
+- [Svenska](https://balancedzero.com/sv/index.html)
+- [தமிழ்](https://balancedzero.com/ta-IN/index.html)
+- [తెలుగు](https://balancedzero.com/te-IN/index.html)
+- [ไทย](https://balancedzero.com/th/index.html)
+- [Türkçe](https://balancedzero.com/tr/index.html)
+- [Українська](https://balancedzero.com/uk/index.html)
+- [اردو](https://balancedzero.com/ur-PK/index.html)
+- [Tiếng Việt](https://balancedzero.com/vi/index.html)
+- [简体中文](https://balancedzero.com/zh-Hans/index.html)
+- [繁體中文](https://balancedzero.com/zh-Hant/index.html)
