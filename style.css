@@ -65,3 +65,9 @@ footer{background:var(--iron);color:#c9d3d1;font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between;padding-block:18px}
 footer a{color:var(--tag)}
 .team{font-weight:600;color:#fff}
+.tm{flex-basis:100%;font-size:13px;opacity:.8}
+.guides ul{list-style:none;padding:0;display:grid;gap:12px}
+.guides li{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:2px solid var(--iron);border-radius:12px;background:#fff}
+.guides li span{font-size:15px;opacity:.85}
+.guide h2{margin-top:28px}
+.cta{text-align:center}

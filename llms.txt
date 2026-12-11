@@ -30,6 +30,11 @@ Use them in the daily scale puzzle and in 30 hand-made puzzles, next to the free
 ### Which countries does it work in?
 Balanced works wherever your store offers it, in 50 languages. Prices come from your own store in your local currency, so the plan always matches the balance you see.
 
+## Guides
+- [Can't change your App Store country because of a leftover balance?](https://balancedzero.com/en-US/change-country-balance.html): Why a few cents of Apple Account balance block a country or region change, and how to bring the balance to exactly 0 so you can switch.
+- [How to spend your Apple Account balance down to exactly 0](https://balancedzero.com/en-US/spend-balance-to-zero.html): Find in-app purchases whose prices add up to your exact Apple Account balance, so nothing is left over and no card is needed.
+- [Only a few cents left on your Apple Account? How to use them up](https://balancedzero.com/en-US/leftover-cents.html): What to do with a tiny leftover Apple Account balance, like a few cents from a gift card, and how to clear it to exactly 0.
+
 ## Pages
 - [Help (English)](https://balancedzero.com/en-US/index.html)
 - [Support](https://balancedzero.com/en-US/support.html)
