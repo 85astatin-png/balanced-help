@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">用你的餘額試試看</h2>
+<p>輸入餘額並選擇你的商店所在國家或地區。你會看到要買哪些砝碼、以你的貨幣顯示的價格，以及信用卡要付多少。餘額一定剛好變成 0。</p>
+<form id="calc" class="calcf" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">商店所在國家或地區</label>
+<select id="calc-sf" name="sf"><option value="TUR">土耳其 (TRY)</option><option value="CHN">中國 (CNY)</option><option value="DNK">丹麥 (DKK)</option><option value="BRA">巴西 (BRL)</option><option value="PAK">巴基斯坦 (PKR)</option><option value="JPN">日本 (JPY)</option><option value="ISR">以色列 (ILS)</option><option value="CAN">加拿大 (CAD)</option><option value="TWN" selected>台灣 (TWD)</option><option value="HUN">匈牙利 (HUF)</option><option value="IDN">印尼 (IDR)</option><option value="IND">印度 (INR)</option><option value="ESP">西班牙 (EUR)</option><option value="HRV">克羅埃西亞 (EUR)</option><option value="GRC">希臘 (EUR)</option><option value="SAU">沙烏地阿拉伯 (SAR)</option><option value="FRA">法國 (EUR)</option><option value="POL">波蘭 (PLN)</option><option value="FIN">芬蘭 (EUR)</option><option value="RUS">俄羅斯 (RUB)</option><option value="KOR">南韓 (KRW)</option><option value="USA">美國 (USD)</option><option value="GBR">英國 (GBP)</option><option value="NOR">挪威 (NOK)</option><option value="THA">泰國 (THB)</option><option value="UKR">烏克蘭 (USD)</option><option value="MYS">馬來西亞 (MYR)</option><option value="CZE">捷克 (CZK)</option><option value="NLD">荷蘭 (EUR)</option><option value="SVK">斯洛伐克 (EUR)</option><option value="SVN">斯洛維尼亞 (EUR)</option><option value="VNM">越南 (VND)</option><option value="SWE">瑞典 (SEK)</option><option value="ITA">義大利 (EUR)</option><option value="PRT">葡萄牙 (EUR)</option><option value="DEU">德國 (EUR)</option><option value="MEX">墨西哥 (MXN)</option><option value="AUS">澳洲 (AUD)</option><option value="ROU">羅馬尼亞 (RON)</option></select></div>
+<div class="fld"><label for="calc-bal">你的餘額</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">$</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="194" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">核對金額</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">價格為商店中 Balanced 砝碼的目前價格。App 一律使用你自己商店的即時價格。本頁面不會購買任何東西。</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">在 App Store 取得 Balanced</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"zh-Hant","t":{"check":"核對金額","your_balance":"你的餘額","enter":"輸入你的餘額","example":"例如：{p}","kg":"{k} kg","total":"合計（砝碼 {n} 個）","total_tax":"未含稅（砝碼 {n} 個）","from_balance":"用餘額","from_card":"用信用卡","plus_tax":"{p} + 稅","card":"將從信用卡扣 {p}","card_tax":"信用卡至少扣 {p}，另加稅","no_card":"不會從信用卡扣款","zero":"平衡了。剩餘 {p}","no_plan":"這個金額沒有方案","a_tax":"在美國和加拿大，價格之外還要加稅。稅額事先無法確定，所以會選比餘額大一級的砝碼，其餘由信用卡支付。"},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>如何使用</h2>
 <ol class="steps">

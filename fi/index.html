@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Kokeile omalla saldollasi</h2>
+<p>Kirjoita saldosi ja valitse kauppasi maa. Näet, mitkä punnukset ostetaan, niiden hinnat omassa valuutassasi ja paljonko kortilta veloitetaan. Saldo päättyy aina tasan nollaan.</p>
+<form id="calc" class="calcf after" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">Kaupan maa</label>
+<select id="calc-sf" name="sf"><option value="NLD">Alankomaat (EUR)</option><option value="AUS">Australia (AUD)</option><option value="BRA">Brasilia (BRL)</option><option value="ESP">Espanja (EUR)</option><option value="KOR">Etelä-Korea (KRW)</option><option value="IDN">Indonesia (IDR)</option><option value="IND">Intia (INR)</option><option value="GBR">Iso-Britannia (GBP)</option><option value="ISR">Israel (ILS)</option><option value="ITA">Italia (EUR)</option><option value="JPN">Japani (JPY)</option><option value="CAN">Kanada (CAD)</option><option value="CHN">Kiina (CNY)</option><option value="GRC">Kreikka (EUR)</option><option value="HRV">Kroatia (EUR)</option><option value="MYS">Malesia (MYR)</option><option value="MEX">Meksiko (MXN)</option><option value="NOR">Norja (NOK)</option><option value="PAK">Pakistan (PKR)</option><option value="PRT">Portugali (EUR)</option><option value="POL">Puola (PLN)</option><option value="FRA">Ranska (EUR)</option><option value="ROU">Romania (RON)</option><option value="SWE">Ruotsi (SEK)</option><option value="DEU">Saksa (EUR)</option><option value="SAU">Saudi-Arabia (SAR)</option><option value="SVK">Slovakia (EUR)</option><option value="SVN">Slovenia (EUR)</option><option value="FIN" selected>Suomi (EUR)</option><option value="TWN">Taiwan (TWD)</option><option value="DNK">Tanska (DKK)</option><option value="THA">Thaimaa (THB)</option><option value="CZE">Tšekki (CZK)</option><option value="TUR">Turkki (TRY)</option><option value="UKR">Ukraina (USD)</option><option value="HUN">Unkari (HUF)</option><option value="RUS">Venäjä (RUB)</option><option value="VNM">Vietnam (VND)</option><option value="USA">Yhdysvallat (USD)</option></select></div>
+<div class="fld"><label for="calc-bal">Saldosi</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">€</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="5,17" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Tarkista summa</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">Hinnat ovat Balancedin punnusten nykyiset hinnat kaupassa. Sovellus käyttää aina oman kauppasi ajantasaisia hintoja. Tällä sivulla ei osteta mitään.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Lataa Balanced App Storesta</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"fi","t":{"check":"Tarkista summa","your_balance":"Saldosi","enter":"Kirjoita saldosi","example":"Esimerkki: {p}","kg":"{k} kg","total":"Yhteensä, painot: {n}","total_tax":"Ennen veroa, painot: {n}","from_balance":"Saldosta","from_card":"Kortilta","plus_tax":"{p} + vero","card":"Kortilta veloitetaan {p}","card_tax":"Kortilta veloitetaan vähintään {p} plus vero","no_card":"Kortilta ei veloiteta mitään","zero":"Tasapainossa. Jää {p}","no_plan":"Tälle summalle ei ole suunnitelmaa","a_tax":"Yhdysvalloissa ja Kanadassa vero lisätään hintaan. Tarkkaa summaa ei tiedetä etukäteen, joten käytetään yhtä saldoa suurempaa painoa ja kortti maksaa loput."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>Näin se toimii</h2>
 <ol class="steps">

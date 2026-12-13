@@ -113,6 +113,27 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Teste com o seu saldo</h2>
+<p>Digite seu saldo e escolha o país da sua loja. Você vê quais pesos comprar, os preços na sua moeda e quanto vai para o seu cartão. O saldo sempre termina em 0 exato.</p>
+<form id="calc" class="calcf" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">País da loja</label>
+<select id="calc-sf" name="sf"><option value="DEU">Alemanha (EUR)</option><option value="SAU">Arábia Saudita (SAR)</option><option value="AUS">Austrália (AUD)</option><option value="BRA" selected>Brasil (BRL)</option><option value="CAN">Canadá (CAD)</option><option value="CHN">China (CNY)</option><option value="KOR">Coreia do Sul (KRW)</option><option value="HRV">Croácia (EUR)</option><option value="DNK">Dinamarca (DKK)</option><option value="SVK">Eslováquia (EUR)</option><option value="SVN">Eslovênia (EUR)</option><option value="ESP">Espanha (EUR)</option><option value="USA">Estados Unidos (USD)</option><option value="FIN">Finlândia (EUR)</option><option value="FRA">França (EUR)</option><option value="GRC">Grécia (EUR)</option><option value="HUN">Hungria (HUF)</option><option value="IND">Índia (INR)</option><option value="IDN">Indonésia (IDR)</option><option value="ISR">Israel (ILS)</option><option value="ITA">Itália (EUR)</option><option value="JPN">Japão (JPY)</option><option value="MYS">Malásia (MYR)</option><option value="MEX">México (MXN)</option><option value="NOR">Noruega (NOK)</option><option value="NLD">Países Baixos (EUR)</option><option value="PAK">Paquistão (PKR)</option><option value="POL">Polônia (PLN)</option><option value="PRT">Portugal (EUR)</option><option value="GBR">Reino Unido (GBP)</option><option value="ROU">Romênia (RON)</option><option value="RUS">Rússia (RUB)</option><option value="SWE">Suécia (SEK)</option><option value="THA">Tailândia (THB)</option><option value="TWN">Taiwan (TWD)</option><option value="CZE">Tchéquia (CZK)</option><option value="TUR">Turquia (TRY)</option><option value="UKR">Ucrânia (USD)</option><option value="VNM">Vietnã (VND)</option></select></div>
+<div class="fld"><label for="calc-bal">Seu saldo</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">R$</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="14,98" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Confira o valor</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">Os preços são os preços atuais dos pesos do Balanced na loja. O app sempre usa os preços ao vivo da sua própria loja. Nada é comprado nesta página.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Baixe o Balanced na App Store</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"pt-BR","t":{"check":"Confira o valor","your_balance":"Seu saldo","enter":"Digite seu saldo","example":"Exemplo: {p}","kg":"{k} kg","total":"Total, pesos: {n}","total_tax":"Antes do imposto, pesos: {n}","from_balance":"Do saldo","from_card":"Do seu cartão","plus_tax":"{p} + imposto","card":"{p} vão para o seu cartão","card_tax":"Pelo menos {p} no seu cartão, mais imposto","no_card":"Nada vai para o seu cartão","zero":"Equilibrado. Sobram {p}","no_plan":"Sem plano para esse valor","a_tax":"Nos EUA e no Canadá, o imposto é somado ao preço. O valor exato não é conhecido antes, então usa-se um peso maior que seu saldo e seu cartão paga o resto."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+<section class="guides amounts"><h2>Planos para valores reais</h2><p class="sub">Centavos que sobraram de vale-presente ou crédito na loja, calculados com o mesmo planejador do app.</p><ul>
+<li><a href="saldo-r-0-37.html"><b>Como zerar um saldo de R$ 0,37 de vale-presente</b></a><span>Sobraram 37 centavos de vale-presente ou crédito na loja? Aqui está o plano exato que leva o saldo de R$ 0,37 a 0.</span></li>
+<li><a href="saldo-r-3-50.html"><b>Como zerar um saldo de R$ 3,50 de vale-presente</b></a><span>Sobrou R$ 3,50 de crédito na loja? Um peso custa exatamente R$ 3,50. Veja o plano que deixa o saldo em 0.</span></li>
+</ul></section>
 <section class="card">
 <h2>Como funciona</h2>
 <ol class="steps">

@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Sprawdź na swoim saldzie</h2>
+<p>Wpisz saldo i wybierz kraj swojego sklepu. Zobaczysz, które odważniki kupić, ich ceny w Twojej walucie i ile zapłaci karta. Saldo zawsze kończy się dokładnie na 0.</p>
+<form id="calc" class="calcf after" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">Kraj sklepu</label>
+<select id="calc-sf" name="sf"><option value="SAU">Arabia Saudyjska (SAR)</option><option value="AUS">Australia (AUD)</option><option value="BRA">Brazylia (BRL)</option><option value="CHN">Chiny (CNY)</option><option value="HRV">Chorwacja (EUR)</option><option value="CZE">Czechy (CZK)</option><option value="DNK">Dania (DKK)</option><option value="FIN">Finlandia (EUR)</option><option value="FRA">Francja (EUR)</option><option value="GRC">Grecja (EUR)</option><option value="ESP">Hiszpania (EUR)</option><option value="NLD">Holandia (EUR)</option><option value="IND">Indie (INR)</option><option value="IDN">Indonezja (IDR)</option><option value="ISR">Izrael (ILS)</option><option value="JPN">Japonia (JPY)</option><option value="CAN">Kanada (CAD)</option><option value="KOR">Korea Południowa (KRW)</option><option value="MYS">Malezja (MYR)</option><option value="MEX">Meksyk (MXN)</option><option value="DEU">Niemcy (EUR)</option><option value="NOR">Norwegia (NOK)</option><option value="PAK">Pakistan (PKR)</option><option value="POL" selected>Polska (PLN)</option><option value="PRT">Portugalia (EUR)</option><option value="RUS">Rosja (RUB)</option><option value="ROU">Rumunia (RON)</option><option value="SVK">Słowacja (EUR)</option><option value="SVN">Słowenia (EUR)</option><option value="USA">Stany Zjednoczone (USD)</option><option value="SWE">Szwecja (SEK)</option><option value="THA">Tajlandia (THB)</option><option value="TWN">Tajwan (TWD)</option><option value="TUR">Turcja (TRY)</option><option value="UKR">Ukraina (USD)</option><option value="HUN">Węgry (HUF)</option><option value="GBR">Wielka Brytania (GBP)</option><option value="VNM">Wietnam (VND)</option><option value="ITA">Włochy (EUR)</option></select></div>
+<div class="fld"><label for="calc-bal">Twoje saldo</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">zł</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="19,47" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Sprawdź kwotę</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">To aktualne ceny odważników Balanced w sklepie. Aplikacja zawsze korzysta z bieżących cen z Twojego sklepu. Na tej stronie nic nie kupujesz.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Pobierz Balanced z App Store</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"pl","t":{"check":"Sprawdź kwotę","your_balance":"Twoje saldo","enter":"Wpisz swoje saldo","example":"Przykład: {p}","kg":"{k} kg","total":"Razem, odważniki: {n}","total_tax":"Przed podatkiem, odważniki: {n}","from_balance":"Z salda","from_card":"Z karty","plus_tax":"{p} + podatek","card":"{p} pójdzie z karty","card_tax":"Min. {p} pójdzie z karty, plus podatek","no_card":"Nic nie pójdzie z karty","zero":"Równowaga. Zostaje {p}","no_plan":"Brak planu dla tej kwoty","a_tax":"W USA i Kanadzie podatek jest doliczany do ceny. Dokładna kwota nie jest znana z góry, więc bierzemy jeden odważnik większy od salda, a resztę pokrywa karta."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>Jak to działa</h2>
 <ol class="steps">

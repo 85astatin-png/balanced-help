@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Prøv med saldoen din</h2>
+<p>Skriv inn saldoen din og velg landet til butikken din. Du ser hvilke lodd du skal kjøpe, prisene i din valuta og hvor mye kortet betaler. Saldoen ender alltid på nøyaktig 0.</p>
+<form id="calc" class="calcf after" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">Butikkens land</label>
+<select id="calc-sf" name="sf"><option value="AUS">Australia (AUD)</option><option value="BRA">Brasil (BRL)</option><option value="CAN">Canada (CAD)</option><option value="DNK">Danmark (DKK)</option><option value="FIN">Finland (EUR)</option><option value="FRA">Frankrike (EUR)</option><option value="GRC">Hellas (EUR)</option><option value="IND">India (INR)</option><option value="IDN">Indonesia (IDR)</option><option value="ISR">Israel (ILS)</option><option value="ITA">Italia (EUR)</option><option value="JPN">Japan (JPY)</option><option value="CHN">Kina (CNY)</option><option value="HRV">Kroatia (EUR)</option><option value="MYS">Malaysia (MYR)</option><option value="MEX">Mexico (MXN)</option><option value="NLD">Nederland (EUR)</option><option value="NOR" selected>Norge (NOK)</option><option value="PAK">Pakistan (PKR)</option><option value="POL">Polen (PLN)</option><option value="PRT">Portugal (EUR)</option><option value="ROU">Romania (RON)</option><option value="RUS">Russland (RUB)</option><option value="SAU">Saudi-Arabia (SAR)</option><option value="SVK">Slovakia (EUR)</option><option value="SVN">Slovenia (EUR)</option><option value="ESP">Spania (EUR)</option><option value="GBR">Storbritannia (GBP)</option><option value="SWE">Sverige (SEK)</option><option value="KOR">Sør-Korea (KRW)</option><option value="TWN">Taiwan (TWD)</option><option value="THA">Thailand (THB)</option><option value="CZE">Tsjekkia (CZK)</option><option value="TUR">Tyrkia (TRY)</option><option value="DEU">Tyskland (EUR)</option><option value="UKR">Ukraina (USD)</option><option value="HUN">Ungarn (HUF)</option><option value="USA">USA (USD)</option><option value="VNM">Vietnam (VND)</option></select></div>
+<div class="fld"><label for="calc-bal">Saldoen din</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">kr</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="61,00" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Sjekk beløpet</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">Prisene er butikkens nåværende priser på loddene i Balanced. Appen bruker alltid de aktuelle prisene fra din egen butikk. Ingenting kjøpes på denne siden.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Last ned Balanced fra App Store</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"nb","t":{"check":"Sjekk beløpet","your_balance":"Saldoen din","enter":"Skriv inn saldoen din","example":"Eksempel: {p}","kg":"{k} kg","total":"Totalt, lodd: {n}","total_tax":"Før avgift, lodd: {n}","from_balance":"Fra saldoen","from_card":"Fra kortet","plus_tax":"{p} + avgift","card":"{p} trekkes fra kortet","card_tax":"Minst {p} trekkes fra kortet, pluss avgift","no_card":"Ingenting trekkes fra kortet","zero":"I balanse. {p} igjen","no_plan":"Ingen plan for dette beløpet","a_tax":"I USA og Canada legges avgift til prisen. Det nøyaktige beløpet er ikke kjent på forhånd, så ett lodd som er større enn saldoen brukes, og kortet betaler resten."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>Slik fungerer det</h2>
 <ol class="steps">

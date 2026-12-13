@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">নিজের ব্যালেন্স দিয়ে দেখুন</h2>
+<p>আপনার ব্যালেন্স লিখুন আর স্টোরের দেশ বেছে নিন। কোন বাটখারা কিনবেন, আপনার মুদ্রায় সেগুলোর দাম আর কার্ড থেকে কত যাবে, সব দেখতে পাবেন। ব্যালেন্স সবসময় ঠিক 0 তে শেষ হয়।</p>
+<form id="calc" class="calcf after" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">স্টোরের দেশ</label>
+<select id="calc-sf" name="sf"><option value="AUS">অস্ট্রেলিয়া (AUD)</option><option value="UKR">ইউক্রেন (USD)</option><option value="ISR">ইজরায়েল (ILS)</option><option value="ITA">ইতালি (EUR)</option><option value="IDN">ইন্দোনেশিয়া (IDR)</option><option value="CAN">কানাডা (CAD)</option><option value="HRV">ক্রোয়েশিয়া (EUR)</option><option value="GRC">গ্রীস (EUR)</option><option value="CHN">চীন (CNY)</option><option value="CZE">চেকিয়া (CZK)</option><option value="JPN">জাপান (JPY)</option><option value="DEU">জার্মানি (EUR)</option><option value="DNK">ডেনমার্ক (DKK)</option><option value="TWN">তাইওয়ান (TWD)</option><option value="TUR">তুরস্ক (TRY)</option><option value="THA">থাইল্যান্ড (THB)</option><option value="KOR">দক্ষিণ কোরিয়া (KRW)</option><option value="NOR">নরওয়ে (NOK)</option><option value="NLD">নেদারল্যান্ডস (EUR)</option><option value="PRT">পর্তুগাল (EUR)</option><option value="PAK">পাকিস্তান (PKR)</option><option value="POL">পোল্যান্ড (PLN)</option><option value="FIN">ফিনল্যান্ড (EUR)</option><option value="FRA">ফ্রান্স (EUR)</option><option value="BRA">ব্রাজিল (BRL)</option><option value="IND" selected>ভারত (INR)</option><option value="VNM">ভিয়েতনাম (VND)</option><option value="USA">মার্কিন যুক্তরাষ্ট্র (USD)</option><option value="MYS">মালয়েশিয়া (MYR)</option><option value="MEX">মেক্সিকো (MXN)</option><option value="GBR">যুক্তরাজ্য (GBP)</option><option value="RUS">রাশিয়া (RUB)</option><option value="ROU">রোমানিয়া (RON)</option><option value="SWE">সুইডেন (SEK)</option><option value="SAU">সৌদি আরব (SAR)</option><option value="ESP">স্পেন (EUR)</option><option value="SVK">স্লোভাকিয়া (EUR)</option><option value="SVN">স্লোভানিয়া (EUR)</option><option value="HUN">হাঙ্গেরি (HUF)</option></select></div>
+<div class="fld"><label for="calc-bal">তোমার ব্যালান্স</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">₹</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="199" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">অঙ্কটা দেখে নাও</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">এগুলো স্টোরে Balanced এর বাটখারার বর্তমান দাম। অ্যাপ সবসময় আপনার নিজের স্টোরের সর্বশেষ দাম ব্যবহার করে। এই পেজে কিছু কেনা হয় না।</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">App Store থেকে Balanced নিন</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"bn-BD","t":{"check":"অঙ্কটা দেখে নাও","your_balance":"তোমার ব্যালান্স","enter":"ব্যালান্স লেখো","example":"যেমন: {p}","kg":"{k} কেজি","total":"মোট বাটখারা: {n}","total_tax":"ট্যাক্সের আগে, বাটখারা: {n}","from_balance":"ব্যালান্স থেকে","from_card":"কার্ড থেকে","plus_tax":"{p} + ট্যাক্স","card":"কার্ড থেকে {p} কাটবে","card_tax":"কার্ড থেকে অন্তত {p} কাটবে, সঙ্গে ট্যাক্স","no_card":"কার্ড থেকে কিছু কাটবে না","zero":"ঠিক সমান। বাকি {p}","no_plan":"এই অঙ্কের কোনো উপায় নেই","a_tax":"আমেরিকা আর কানাডায় দামের ওপর ট্যাক্স যোগ হয়। আগে থেকে ঠিক জানা যায় না, তাই ব্যালান্সের চেয়ে বড় একটা বাটখারা নেওয়া হয়, বাকিটা কার্ড থেকে কাটে।"},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>কীভাবে কাজ করে</h2>
 <ol class="steps">

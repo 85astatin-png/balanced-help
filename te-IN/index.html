@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">మీ బ్యాలెన్స్‌తో ప్రయత్నించండి</h2>
+<p>మీ బ్యాలెన్స్ టైప్ చేసి మీ స్టోర్ దేశాన్ని ఎంచుకోండి. ఏ తూకం రాళ్ళు కొనాలి, మీ కరెన్సీలో వాటి ధరలు, కార్డు నుండి ఎంత వెళ్తుంది అన్నీ చూస్తారు. బ్యాలెన్స్ ఎప్పుడూ సరిగ్గా 0 వద్ద ముగుస్తుంది.</p>
+<form id="calc" class="calcf" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">స్టోర్ దేశం</label>
+<select id="calc-sf" name="sf"><option value="AUS">ఆస్ట్రేలియా (AUD)</option><option value="IDN">ఇండోనేషియా (IDR)</option><option value="ISR">ఇజ్రాయెల్ (ILS)</option><option value="ITA">ఇటలీ (EUR)</option><option value="UKR">ఉక్రెయిన్ (USD)</option><option value="CAN">కెనడా (CAD)</option><option value="HRV">క్రొయేషియా (EUR)</option><option value="GRC">గ్రీస్ (EUR)</option><option value="CZE">చెకియా (CZK)</option><option value="CHN">చైనా (CNY)</option><option value="JPN">జపాన్ (JPY)</option><option value="DEU">జర్మనీ (EUR)</option><option value="DNK">డెన్మార్క్ (DKK)</option><option value="TUR">తుర్కియె (TRY)</option><option value="TWN">తైవాన్ (TWD)</option><option value="THA">థాయిలాండ్ (THB)</option><option value="KOR">దక్షిణ కొరియా (KRW)</option><option value="NOR">నార్వే (NOK)</option><option value="NLD">నెదర్లాండ్స్ (EUR)</option><option value="PAK">పాకిస్తాన్ (PKR)</option><option value="PRT">పోర్చుగల్ (EUR)</option><option value="POL">పోలాండ్ (PLN)</option><option value="FIN">ఫిన్లాండ్ (EUR)</option><option value="FRA">ఫ్రాన్స్‌ (EUR)</option><option value="BRA">బ్రెజిల్ (BRL)</option><option value="IND" selected>భారతదేశం (INR)</option><option value="MYS">మలేషియా (MYR)</option><option value="MEX">మెక్సికో (MXN)</option><option value="GBR">యునైటెడ్ కింగ్‌డమ్ (GBP)</option><option value="USA">యునైటెడ్ స్టేట్స్ (USD)</option><option value="RUS">రష్యా (RUB)</option><option value="ROU">రోమేనియా (RON)</option><option value="VNM">వియత్నాం (VND)</option><option value="SAU">సౌదీ అరేబియా (SAR)</option><option value="ESP">స్పెయిన్ (EUR)</option><option value="SVK">స్లొవేకియా (EUR)</option><option value="SVN">స్లోవేనియా (EUR)</option><option value="SWE">స్వీడన్ (SEK)</option><option value="HUN">హంగేరీ (HUF)</option></select></div>
+<div class="fld"><label for="calc-bal">నీ బ్యాలెన్స్</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">₹</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="199" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">మొత్తం చూసుకో</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">ఇవి స్టోర్‌లో Balanced తూకం రాళ్ళ ప్రస్తుత ధరలు. యాప్ ఎప్పుడూ మీ సొంత స్టోర్ తాజా ధరలనే వాడుతుంది. ఈ పేజీలో ఏమీ కొనబడదు.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">App Store లో Balanced పొందండి</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"te-IN","t":{"check":"మొత్తం చూసుకో","your_balance":"నీ బ్యాలెన్స్","enter":"బ్యాలెన్స్ రాయి","example":"ఉదాహరణ: {p}","kg":"{k} కిలో","total":"మొత్తం తూకం రాళ్లు: {n}","total_tax":"ట్యాక్స్ ముందు, తూకం రాళ్లు: {n}","from_balance":"బ్యాలెన్స్ నుంచి","from_card":"కార్డు నుంచి","plus_tax":"{p} + ట్యాక్స్","card":"కార్డు నుంచి {p} కట్ అవుతుంది","card_tax":"కార్డు నుంచి కనీసం {p} కట్ అవుతుంది, పైన ట్యాక్స్","no_card":"కార్డు నుంచి ఏమీ కట్ కాదు","zero":"సమానం. మిగిలింది {p}","no_plan":"ఈ మొత్తానికి దారి లేదు","a_tax":"అమెరికా, కెనడాలో ధరకు ట్యాక్స్ కలుస్తుంది. అది ముందే సరిగ్గా తెలియదు, అందుకే బ్యాలెన్స్ కంటే పెద్ద ఒక తూకం రాయి వాడి, మిగతాది కార్డు నుంచి కట్ చేస్తారు."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>ఇది ఎలా పనిచేస్తుంది</h2>
 <ol class="steps">

@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Próbáld ki a saját egyenlegeddel</h2>
+<p>Írd be az egyenleged, és válaszd ki az áruházad országát. Látod, mely súlyokat vedd meg, az áraikat a saját pénznemedben, és hogy mennyit fizet a kártyád. Az egyenleg mindig pontosan 0 lesz.</p>
+<form id="calc" class="calcf after" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">Áruház országa</label>
+<select id="calc-sf" name="sf"><option value="AUS">Ausztrália (AUD)</option><option value="BRA">Brazília (BRL)</option><option value="CZE">Csehország (CZK)</option><option value="DNK">Dánia (DKK)</option><option value="KOR">Dél-Korea (KRW)</option><option value="USA">Egyesült Államok (USD)</option><option value="GBR">Egyesült Királyság (GBP)</option><option value="FIN">Finnország (EUR)</option><option value="FRA">Franciaország (EUR)</option><option value="GRC">Görögország (EUR)</option><option value="NLD">Hollandia (EUR)</option><option value="HRV">Horvátország (EUR)</option><option value="IND">India (INR)</option><option value="IDN">Indonézia (IDR)</option><option value="ISR">Izrael (ILS)</option><option value="JPN">Japán (JPY)</option><option value="CAN">Kanada (CAD)</option><option value="CHN">Kína (CNY)</option><option value="POL">Lengyelország (PLN)</option><option value="HUN" selected>Magyarország (HUF)</option><option value="MYS">Malajzia (MYR)</option><option value="MEX">Mexikó (MXN)</option><option value="DEU">Németország (EUR)</option><option value="NOR">Norvégia (NOK)</option><option value="ITA">Olaszország (EUR)</option><option value="RUS">Oroszország (RUB)</option><option value="PAK">Pakisztán (PKR)</option><option value="PRT">Portugália (EUR)</option><option value="ROU">Románia (RON)</option><option value="ESP">Spanyolország (EUR)</option><option value="SWE">Svédország (SEK)</option><option value="SAU">Szaúd-Arábia (SAR)</option><option value="SVK">Szlovákia (EUR)</option><option value="SVN">Szlovénia (EUR)</option><option value="TWN">Tajvan (TWD)</option><option value="THA">Thaiföld (THB)</option><option value="TUR">Törökország (TRY)</option><option value="UKR">Ukrajna (USD)</option><option value="VNM">Vietnám (VND)</option></select></div>
+<div class="fld"><label for="calc-bal">Az egyenleged</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">Ft</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="1948" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Ellenőrizd az összeget</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">Az árak a Balanced súlyainak aktuális áruházi árai. Az app mindig a saját áruházad élő árait használja. Ezen az oldalon semmit nem vásárolsz.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Balanced letöltése az App Store-ból</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"hu","t":{"check":"Ellenőrizd az összeget","your_balance":"Az egyenleged","enter":"Írd be az egyenleged","example":"Például: {p}","kg":"{k} kg","total":"Összesen, súlyok: {n}","total_tax":"Adó nélkül, súlyok: {n}","from_balance":"Egyenlegből","from_card":"Kártyáról","plus_tax":"{p} + adó","card":"A kártyádról {p} megy le","card_tax":"A kártyádról legalább {p} megy le, plusz adó","no_card":"A kártyádról nem vonunk le semmit","zero":"Egyensúlyban. Marad: {p}","no_plan":"Erre az összegre nincs terv","a_tax":"Az USA-ban és Kanadában az árhoz adó jön. A pontos összeg előre nem ismert, ezért egy, az egyenlegnél nagyobb súlyt használunk, a többit a kártya fizeti."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>Hogyan működik</h2>
 <ol class="steps">

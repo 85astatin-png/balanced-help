@@ -113,6 +113,28 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Kendi bakiyenle dene</h2>
+<p>Bakiyeni yaz, mağazanın ülkesini seç. Hangi ağırlıkları alacağını, kendi para birimindeki fiyatlarını ve kartından ne kadar çekileceğini görürsün. Bakiye her zaman tam 0 olur.</p>
+<form id="calc" class="calcf after" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">Mağaza ülkesi</label>
+<select id="calc-sf" name="sf"><option value="DEU">Almanya (EUR)</option><option value="USA">Amerika Birleşik Devletleri (USD)</option><option value="AUS">Avustralya (AUD)</option><option value="GBR">Birleşik Krallık (GBP)</option><option value="BRA">Brezilya (BRL)</option><option value="CZE">Çekya (CZK)</option><option value="CHN">Çin (CNY)</option><option value="DNK">Danimarka (DKK)</option><option value="IDN">Endonezya (IDR)</option><option value="FIN">Finlandiya (EUR)</option><option value="FRA">Fransa (EUR)</option><option value="KOR">Güney Kore (KRW)</option><option value="HRV">Hırvatistan (EUR)</option><option value="IND">Hindistan (INR)</option><option value="NLD">Hollanda (EUR)</option><option value="ESP">İspanya (EUR)</option><option value="ISR">İsrail (ILS)</option><option value="SWE">İsveç (SEK)</option><option value="ITA">İtalya (EUR)</option><option value="JPN">Japonya (JPY)</option><option value="CAN">Kanada (CAD)</option><option value="HUN">Macaristan (HUF)</option><option value="MYS">Malezya (MYR)</option><option value="MEX">Meksika (MXN)</option><option value="NOR">Norveç (NOK)</option><option value="PAK">Pakistan (PKR)</option><option value="POL">Polonya (PLN)</option><option value="PRT">Portekiz (EUR)</option><option value="ROU">Romanya (RON)</option><option value="RUS">Rusya (RUB)</option><option value="SVK">Slovakya (EUR)</option><option value="SVN">Slovenya (EUR)</option><option value="SAU">Suudi Arabistan (SAR)</option><option value="THA">Tayland (THB)</option><option value="TWN">Tayvan (TWD)</option><option value="TUR" selected>Türkiye (TRY)</option><option value="UKR">Ukrayna (USD)</option><option value="VNM">Vietnam (VND)</option><option value="GRC">Yunanistan (EUR)</option></select></div>
+<div class="fld"><label for="calc-bal">Kalan bakiyen</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">₺</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="43,88" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Tutarı kontrol et</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">Fiyatlar, Balanced ağırlıklarının mağazadaki güncel fiyatlarıdır. Uygulama her zaman kendi mağazandaki canlı fiyatları kullanır. Bu sayfada hiçbir şey satın alınmaz.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Balanced'ı App Store'dan indir</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"tr","t":{"check":"Tutarı kontrol et","your_balance":"Kalan bakiyen","enter":"Bakiyeni yaz","example":"Örnek: {p}","kg":"{k} kg","total":"{n} ağırlık, toplam","total_tax":"{n} ağırlık, vergi hariç","from_balance":"Bakiyenden","from_card":"Kartından","plus_tax":"{p} + vergi","card":"{p} kartından çekilir","card_tax":"Kartından en az {p} çekilir, vergi eklenir","no_card":"Kartından çekim yok","zero":"Dengede. Kalan {p}","no_plan":"Bu tutar için plan yok","a_tax":"ABD ve Kanada'da fiyata vergi eklenir. Vergi önceden kesin bilinmediği için bakiyeyi aşan tek ağırlık kullanılır, üstü kartından çekilir."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+<section class="guides amounts"><h2>Gerçek tutarlar için planlar</h2><p class="sub">Hediye kartından ya da iadeden kalan kuruşlar, uygulamanın kullandığı planlayıcıyla hesaplandı.</p><ul>
+<li><a href="23-15-tl-bakiye.html"><b>23,15 TL hediye kartı bakiyesi tam 0'a nasıl indirilir</b></a><span>Hesabında 23,15 TL mi kaldı? Bakiyeyi tam 0 yapan plan, her fiyatıyla burada.</span></li>
+<li><a href="0-09-tl-bakiye.html"><b>0,09 TL kalan bakiye nasıl sıfırlanır</b></a><span>Hesapta 9 kuruş kaldı ve ülke değiştiremiyor musun? 0,09 TL bakiyeyi tam 0 yapan plan burada.</span></li>
+<li><a href="62-10-tl-bakiye.html"><b>62,10 TL hediye kartı bakiyesi tam 0'a nasıl indirilir</b></a><span>62,10 TL kalan bakiye, kartından tek kuruş çekilmeden tam 0 olabilir. Ağırlıklar ve fiyatlarıyla plan burada.</span></li>
+</ul></section>
 <section class="card">
 <h2>Nasıl çalışır</h2>
 <ol class="steps">

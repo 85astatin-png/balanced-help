@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">ลองกับยอดคงเหลือของคุณ</h2>
+<p>พิมพ์ยอดคงเหลือแล้วเลือกประเทศของร้านค้า คุณจะเห็นว่าต้องซื้อตุ้มน้ำหนักไหน ราคาเป็นสกุลเงินของคุณ และบัตรต้องจ่ายเท่าไร ยอดคงเหลือจะจบที่ 0 พอดีเสมอ</p>
+<form id="calc" class="calcf" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">ประเทศของร้านค้า</label>
+<select id="calc-sf" name="sf"><option value="GRC">กรีซ (EUR)</option><option value="KOR">เกาหลีใต้ (KRW)</option><option value="CAN">แคนาดา (CAD)</option><option value="HRV">โครเอเชีย (EUR)</option><option value="CHN">จีน (CNY)</option><option value="CZE">เช็ก (CZK)</option><option value="SAU">ซาอุดีอาระเบีย (SAR)</option><option value="JPN">ญี่ปุ่น (JPY)</option><option value="DNK">เดนมาร์ก (DKK)</option><option value="TUR">ตุรกี (TRY)</option><option value="TWN">ไต้หวัน (TWD)</option><option value="THA" selected>ไทย (THB)</option><option value="NOR">นอร์เวย์ (NOK)</option><option value="NLD">เนเธอร์แลนด์ (EUR)</option><option value="BRA">บราซิล (BRL)</option><option value="PAK">ปากีสถาน (PKR)</option><option value="PRT">โปรตุเกส (EUR)</option><option value="POL">โปแลนด์ (PLN)</option><option value="FRA">ฝรั่งเศส (EUR)</option><option value="FIN">ฟินแลนด์ (EUR)</option><option value="MYS">มาเลเซีย (MYR)</option><option value="MEX">เม็กซิโก (MXN)</option><option value="UKR">ยูเครน (USD)</option><option value="DEU">เยอรมนี (EUR)</option><option value="RUS">รัสเซีย (RUB)</option><option value="ROU">โรมาเนีย (RON)</option><option value="VNM">เวียดนาม (VND)</option><option value="ESP">สเปน (EUR)</option><option value="SVK">สโลวะเกีย (EUR)</option><option value="SVN">สโลวีเนีย (EUR)</option><option value="SWE">สวีเดน (SEK)</option><option value="USA">สหรัฐอเมริกา (USD)</option><option value="GBR">สหราชอาณาจักร (GBP)</option><option value="AUS">ออสเตรเลีย (AUD)</option><option value="ITA">อิตาลี (EUR)</option><option value="IND">อินเดีย (INR)</option><option value="IDN">อินโดนีเซีย (IDR)</option><option value="ISR">อิสราเอล (ILS)</option><option value="HUN">ฮังการี (HUF)</option></select></div>
+<div class="fld"><label for="calc-bal">ยอดคงเหลือของคุณ</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">฿</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="195" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">เช็กจำนวนเงิน</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">ราคาเหล่านี้คือราคาปัจจุบันของตุ้มน้ำหนัก Balanced ในร้านค้า แอปใช้ราคาล่าสุดจากร้านค้าของคุณเองเสมอ ไม่มีการซื้ออะไรในหน้านี้</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">ดาวน์โหลด Balanced บน App Store</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"th","t":{"check":"เช็กจำนวนเงิน","your_balance":"ยอดคงเหลือของคุณ","enter":"ใส่ยอดคงเหลือของคุณ","example":"ตัวอย่าง: {p}","kg":"{k} กก.","total":"รวม ตุ้มน้ำหนัก {n}","total_tax":"ก่อนภาษี ตุ้มน้ำหนัก {n}","from_balance":"จากยอดคงเหลือ","from_card":"จากบัตรของคุณ","plus_tax":"{p} + ภาษี","card":"ตัดเงินจากบัตร {p}","card_tax":"ตัดจากบัตรอย่างน้อย {p} บวกภาษี","no_card":"ไม่ตัดเงินจากบัตรของคุณ","zero":"สมดุลแล้ว เหลือ {p}","no_plan":"ไม่มีวิธีสำหรับจำนวนนี้","a_tax":"ในสหรัฐฯ และแคนาดา ภาษีจะบวกเพิ่มจากราคา เพราะรู้ยอดภาษีที่แน่นอนล่วงหน้าไม่ได้ จึงใช้ตุ้มน้ำหนักหนึ่งอันที่มากกว่ายอดคงเหลือ และบัตรจ่ายส่วนที่เหลือ"},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>ใช้งานอย่างไร</h2>
 <ol class="steps">

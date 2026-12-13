@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">तुमच्या बॅलन्सने करून पाहा</h2>
+<p>तुमचा बॅलन्स लिहा आणि तुमच्या स्टोअरचा देश निवडा. कोणती वजने घ्यायची, तुमच्या चलनात त्यांच्या किमती आणि कार्डमधून किती जातील हे दिसेल. बॅलन्स नेहमी अगदी 0 वर संपतो.</p>
+<form id="calc" class="calcf" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">स्टोअरचा देश</label>
+<select id="calc-sf" name="sf"><option value="IDN">इंडोनेशिया (IDR)</option><option value="ITA">इटली (EUR)</option><option value="ISR">इस्त्राइल (ILS)</option><option value="AUS">ऑस्ट्रेलिया (AUD)</option><option value="CAN">कॅनडा (CAD)</option><option value="HRV">क्रोएशिया (EUR)</option><option value="GRC">ग्रीस (EUR)</option><option value="CHN">चीन (CNY)</option><option value="JPN">जपान (JPY)</option><option value="DEU">जर्मनी (EUR)</option><option value="CZE">झेकिया (CZK)</option><option value="DNK">डेन्मार्क (DKK)</option><option value="TUR">तुर्किये (TRY)</option><option value="TWN">तैवान (TWD)</option><option value="THA">थायलंड (THB)</option><option value="KOR">दक्षिण कोरिया (KRW)</option><option value="NLD">नेदरलँड (EUR)</option><option value="NOR">नॉर्वे (NOK)</option><option value="PAK">पाकिस्तान (PKR)</option><option value="PRT">पोर्तुगाल (EUR)</option><option value="POL">पोलंड (PLN)</option><option value="FIN">फिनलंड (EUR)</option><option value="FRA">फ्रान्स (EUR)</option><option value="BRA">ब्राझिल (BRL)</option><option value="IND" selected>भारत (INR)</option><option value="MYS">मलेशिया (MYR)</option><option value="MEX">मेक्सिको (MXN)</option><option value="UKR">युक्रेन (USD)</option><option value="GBR">युनायटेड किंगडम (GBP)</option><option value="USA">युनायटेड स्टेट्स (USD)</option><option value="RUS">रशिया (RUB)</option><option value="ROU">रोमानिया (RON)</option><option value="VNM">व्हिएतनाम (VND)</option><option value="SAU">सौदी अरब (SAR)</option><option value="ESP">स्पेन (EUR)</option><option value="SVK">स्लोव्हाकिया (EUR)</option><option value="SVN">स्लोव्हेनिया (EUR)</option><option value="SWE">स्वीडन (SEK)</option><option value="HUN">हंगेरी (HUF)</option></select></div>
+<div class="fld"><label for="calc-bal">तुझा बॅलन्स</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">₹</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="199" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">रक्कम तपास</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">या स्टोअरमधील Balanced वजनांच्या सध्याच्या किमती आहेत. ॲप नेहमी तुमच्या स्वतःच्या स्टोअरच्या ताज्या किमती वापरते. या पेजवर काहीही खरेदी होत नाही.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">App Store वर Balanced मिळवा</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"mr-IN","t":{"check":"रक्कम तपास","your_balance":"तुझा बॅलन्स","enter":"तुझा बॅलन्स लिही","example":"उदाहरण: {p}","kg":"{k} किलो","total":"एकूण वजने: {n}","total_tax":"टॅक्सआधी, वजने: {n}","from_balance":"बॅलन्समधून","from_card":"कार्डातून","plus_tax":"{p} + टॅक्स","card":"कार्डातून {p} कापले जातील","card_tax":"कार्डातून किमान {p} कापले जातील, वर टॅक्स","no_card":"कार्डातून काही कापले जाणार नाही","zero":"बरोबर. उरले {p}","no_plan":"या रकमेला मार्ग नाही","a_tax":"अमेरिका आणि कॅनडात किमतीवर टॅक्स लागतो. तो आधी नेमका कळत नाही, म्हणून बॅलन्सपेक्षा मोठे एक वजन वापरले जाते आणि उरलेले कार्डातून कापले जाते."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>हे कसे काम करते</h2>
 <ol class="steps">

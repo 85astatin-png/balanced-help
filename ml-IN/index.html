@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">നിങ്ങളുടെ ബാലൻസ് കൊണ്ട് നോക്കൂ</h2>
+<p>ബാലൻസ് ടൈപ്പ് ചെയ്ത് നിങ്ങളുടെ സ്റ്റോറിന്റെ രാജ്യം തിരഞ്ഞെടുക്കൂ. ഏതൊക്കെ തൂക്കക്കട്ടികൾ വാങ്ങണം, നിങ്ങളുടെ കറൻസിയിൽ അവയുടെ വില, കാർഡിൽ നിന്ന് എത്ര പോകും എന്നിവ കാണാം. ബാലൻസ് എപ്പോഴും കൃത്യം 0 ൽ അവസാനിക്കും.</p>
+<form id="calc" class="calcf" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">സ്റ്റോറിന്റെ രാജ്യം</label>
+<select id="calc-sf" name="sf"><option value="USA">അമേരിക്കൻ ഐക്യനാടുകൾ (USD)</option><option value="IDN">ഇന്തോനേഷ്യ (IDR)</option><option value="IND" selected>ഇന്ത്യ (INR)</option><option value="ISR">ഇസ്രായേൽ (ILS)</option><option value="ITA">ഇറ്റലി (EUR)</option><option value="UKR">ഉക്രെയ്‌ൻ (USD)</option><option value="AUS">ഓസ്‌ട്രേലിയ (AUD)</option><option value="CAN">കാനഡ (CAD)</option><option value="HRV">ക്രൊയേഷ്യ (EUR)</option><option value="GRC">ഗ്രീസ് (EUR)</option><option value="CZE">ചെക്കിയ (CZK)</option><option value="CHN">ചൈന (CNY)</option><option value="JPN">ജപ്പാൻ (JPY)</option><option value="DEU">ജർമ്മനി (EUR)</option><option value="DNK">ഡെൻമാർക്ക് (DKK)</option><option value="THA">തായ്‌ലാൻഡ് (THB)</option><option value="TWN">തായ്‌വാൻ (TWD)</option><option value="TUR">തുർക്കിയെ (TRY)</option><option value="KOR">ദക്ഷിണകൊറിയ (KRW)</option><option value="NLD">നെതർലാൻഡ്‌സ് (EUR)</option><option value="NOR">നോർവെ (NOK)</option><option value="PAK">പാക്കിസ്ഥാൻ (PKR)</option><option value="PRT">പോർച്ചുഗൽ (EUR)</option><option value="POL">പോളണ്ട് (PLN)</option><option value="FIN">ഫിൻലാൻഡ് (EUR)</option><option value="FRA">ഫ്രാൻസ് (EUR)</option><option value="BRA">ബ്രസീൽ (BRL)</option><option value="MYS">മലേഷ്യ (MYR)</option><option value="MEX">മെക്സിക്കോ (MXN)</option><option value="GBR">യുണൈറ്റഡ് കിംഗ്ഡം (GBP)</option><option value="VNM">വിയറ്റ്നാം (VND)</option><option value="SAU">സൗദി അറേബ്യ (SAR)</option><option value="ESP">സ്‌പെയിൻ (EUR)</option><option value="SVK">സ്ലോവാക്യ (EUR)</option><option value="SVN">സ്ലോവേനിയ (EUR)</option><option value="SWE">സ്വീഡൻ (SEK)</option><option value="HUN">ഹംഗറി (HUF)</option><option value="RUS">റഷ്യ (RUB)</option><option value="ROU">റൊമാനിയ (RON)</option></select></div>
+<div class="fld"><label for="calc-bal">നിന്റെ ബാലൻസ്</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">₹</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="199" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">തുക ഒന്നുകൂടി നോക്കൂ</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">ഇവ സ്റ്റോറിലെ Balanced തൂക്കക്കട്ടികളുടെ ഇപ്പോഴത്തെ വിലകളാണ്. ആപ്പ് എപ്പോഴും നിങ്ങളുടെ സ്വന്തം സ്റ്റോറിലെ പുതിയ വിലകൾ ഉപയോഗിക്കുന്നു. ഈ പേജിൽ ഒന്നും വാങ്ങുന്നില്ല.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">App Store-ൽ നിന്ന് Balanced നേടൂ</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"ml-IN","t":{"check":"തുക ഒന്നുകൂടി നോക്കൂ","your_balance":"നിന്റെ ബാലൻസ്","enter":"ബാലൻസ് എഴുതൂ","example":"ഉദാഹരണം: {p}","kg":"{k} കിലോ","total":"ആകെ തൂക്കക്കട്ടി: {n}","total_tax":"ടാക്സ് ഒഴികെ, തൂക്കക്കട്ടി: {n}","from_balance":"ബാലൻസിൽ നിന്ന്","from_card":"കാർഡിൽ നിന്ന്","plus_tax":"{p} + ടാക്സ്","card":"കാർഡിൽ നിന്ന് {p} പോകും","card_tax":"കാർഡിൽ നിന്ന് കുറഞ്ഞത് {p} പോകും, കൂടെ ടാക്സ്","no_card":"കാർഡിൽ നിന്ന് ഒന്നും പോകില്ല","zero":"ബാലൻസ് ആയി. ബാക്കി {p}","no_plan":"ഈ തുകയ്ക്ക് വഴിയില്ല","a_tax":"അമേരിക്കയിലും കാനഡയിലും വിലയ്ക്ക് ടാക്സ് കൂടും. തുക മുൻകൂട്ടി കൃത്യമായി അറിയില്ല, അതിനാൽ ബാലൻസിനേക്കാൾ വലിയ ഒരു തൂക്കക്കട്ടി ഉപയോഗിച്ച് ബാക്കി കാർഡിൽ നിന്ന് പോകും."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>ഇത് എങ്ങനെ പ്രവർത്തിക്കുന്നു</h2>
 <ol class="steps">

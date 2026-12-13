@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Cuba dengan baki anda</h2>
+<p>Taip baki anda dan pilih negara kedai anda. Anda akan nampak pemberat mana yang perlu dibeli, harganya dalam mata wang anda dan berapa yang dibayar oleh kad. Baki sentiasa berakhir tepat pada 0.</p>
+<form id="calc" class="calcf" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">Negara kedai</label>
+<select id="calc-sf" name="sf"><option value="USA">Amerika Syarikat (USD)</option><option value="SAU">Arab Saudi (SAR)</option><option value="AUS">Australia (AUD)</option><option value="NLD">Belanda (EUR)</option><option value="BRA">Brazil (BRL)</option><option value="CHN">China (CNY)</option><option value="HRV">Croatia (EUR)</option><option value="CZE">Czechia (CZK)</option><option value="DNK">Denmark (DKK)</option><option value="FIN">Finland (EUR)</option><option value="GRC">Greece (EUR)</option><option value="HUN">Hungary (HUF)</option><option value="IND">India (INR)</option><option value="IDN">Indonesia (IDR)</option><option value="ISR">Israel (ILS)</option><option value="ITA">Itali (EUR)</option><option value="JPN">Jepun (JPY)</option><option value="DEU">Jerman (EUR)</option><option value="CAN">Kanada (CAD)</option><option value="KOR">Korea Selatan (KRW)</option><option value="MYS" selected>Malaysia (MYR)</option><option value="MEX">Mexico (MXN)</option><option value="NOR">Norway (NOK)</option><option value="PAK">Pakistan (PKR)</option><option value="FRA">Perancis (EUR)</option><option value="POL">Poland (PLN)</option><option value="PRT">Portugal (EUR)</option><option value="ROU">Romania (RON)</option><option value="RUS">Rusia (RUB)</option><option value="ESP">Sepanyol (EUR)</option><option value="SVK">Slovakia (EUR)</option><option value="SVN">Slovenia (EUR)</option><option value="SWE">Sweden (SEK)</option><option value="TWN">Taiwan (TWD)</option><option value="THA">Thailand (THB)</option><option value="TUR">Turkiye (TRY)</option><option value="UKR">Ukraine (USD)</option><option value="GBR">United Kingdom (GBP)</option><option value="VNM">Vietnam (VND)</option></select></div>
+<div class="fld"><label for="calc-bal">Baki kamu</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">RM</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="14.98" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Semak jumlah</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">Harga ini ialah harga semasa pemberat Balanced di kedai. Aplikasi sentiasa menggunakan harga terkini dari kedai anda sendiri. Tiada apa yang dibeli di halaman ini.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Dapatkan Balanced di App Store</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"ms","t":{"check":"Semak jumlah","your_balance":"Baki kamu","enter":"Masukkan baki kamu","example":"Contoh: {p}","kg":"{k} kg","total":"Jumlah, pemberat: {n}","total_tax":"Sebelum cukai, pemberat: {n}","from_balance":"Daripada baki","from_card":"Daripada kad kamu","plus_tax":"{p} + cukai","card":"{p} dicaj ke kad kamu","card_tax":"Sekurang-kurangnya {p} dicaj ke kad, tambah cukai","no_card":"Tiada caj ke kad kamu","zero":"Seimbang. Tinggal {p}","no_plan":"Tiada cara untuk jumlah ini","a_tax":"Di AS dan Kanada, cukai ditambah pada harga. Jumlah tepatnya tidak diketahui lebih awal, jadi satu pemberat yang lebih besar daripada baki kamu digunakan dan kad membayar selebihnya."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>Cara ia berfungsi</h2>
 <ol class="steps">

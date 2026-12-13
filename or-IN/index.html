@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">ଆପଣଙ୍କ ବାଲାନ୍ସରେ ଚେଷ୍ଟା କରନ୍ତୁ</h2>
+<p>ଆପଣଙ୍କ ବାଲାନ୍ସ ଲେଖନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ଷ୍ଟୋରର ଦେଶ ବାଛନ୍ତୁ। କେଉଁ ବାଟଖରା କିଣିବେ, ଆପଣଙ୍କ ମୁଦ୍ରାରେ ସେଗୁଡ଼ିକର ଦାମ ଏବଂ କାର୍ଡରୁ କେତେ ଯିବ ତାହା ଦେଖିବେ। ବାଲାନ୍ସ ସବୁବେଳେ ଠିକ୍ 0 ରେ ଶେଷ ହୁଏ।</p>
+<form id="calc" class="calcf" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">ଷ୍ଟୋରର ଦେଶ</label>
+<select id="calc-sf" name="sf"><option value="AUS">ଅଷ୍ଟ୍ରେଲିଆ (AUD)</option><option value="ITA">ଇଟାଲୀ (EUR)</option><option value="IDN">ଇଣ୍ଡୋନେସିଆ (IDR)</option><option value="ISR">ଇସ୍ରାଏଲ୍ (ILS)</option><option value="CAN">କାନାଡା (CAD)</option><option value="HRV">କ୍ରୋଏସିଆ (EUR)</option><option value="GRC">ଗ୍ରୀସ୍ (EUR)</option><option value="CHN">ଚୀନ୍‌ (CNY)</option><option value="CZE">ଚେଚିଆ (CZK)</option><option value="DEU">ଜର୍ମାନୀ (EUR)</option><option value="JPN">ଜାପାନ (JPY)</option><option value="DNK">ଡେନମାର୍କ (DKK)</option><option value="TWN">ତାଇୱାନ (TWD)</option><option value="TUR">ତୁର୍କୀ (TRY)</option><option value="THA">ଥାଇଲ୍ୟାଣ୍ଡ (THB)</option><option value="KOR">ଦକ୍ଷିଣ କୋରିଆ (KRW)</option><option value="NOR">ନରୱେ (NOK)</option><option value="NLD">ନେଦରଲ୍ୟାଣ୍ଡ (EUR)</option><option value="PRT">ପର୍ତ୍ତୁଗାଲ୍ (EUR)</option><option value="PAK">ପାକିସ୍ତାନ (PKR)</option><option value="POL">ପୋଲାଣ୍ଡ (PLN)</option><option value="FIN">ଫିନଲ୍ୟାଣ୍ଡ (EUR)</option><option value="FRA">ଫ୍ରାନ୍ସ (EUR)</option><option value="BRA">ବ୍ରାଜିଲ୍ (BRL)</option><option value="IND" selected>ଭାରତ (INR)</option><option value="VNM">ଭିଏତନାମ୍ (VND)</option><option value="MYS">ମାଲେସିଆ (MYR)</option><option value="MEX">ମେକ୍ସିକୋ (MXN)</option><option value="USA">ଯୁକ୍ତ ରାଷ୍ଟ୍ର (USD)</option><option value="GBR">ଯୁକ୍ତରାଜ୍ୟ (GBP)</option><option value="UKR">ୟୁକ୍ରେନ୍ (USD)</option><option value="RUS">ରୁଷିଆ (RUB)</option><option value="ROU">ରୋମାନିଆ (RON)</option><option value="SAU">ସାଉଦି ଆରବିଆ (SAR)</option><option value="ESP">ସ୍ପେନ୍ (EUR)</option><option value="SVK">ସ୍ଲୋଭାକିଆ (EUR)</option><option value="SVN">ସ୍ଲୋଭେନିଆ (EUR)</option><option value="SWE">ସ୍ୱିଡେନ୍‌ (SEK)</option><option value="HUN">ହଙ୍ଗେରୀ (HUF)</option></select></div>
+<div class="fld"><label for="calc-bal">ତୁମର ବ୍ୟାଲେନ୍ସ</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">₹</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="199" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">ଟଙ୍କା ଦେଖିନିଅ</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">ଏଗୁଡ଼ିକ ଷ୍ଟୋରରେ Balanced ବାଟଖରାର ବର୍ତ୍ତମାନ ଦାମ। ଆପ୍ ସବୁବେଳେ ଆପଣଙ୍କ ନିଜ ଷ୍ଟୋରର ସଦ୍ୟ ଦାମ ବ୍ୟବହାର କରେ। ଏହି ପୃଷ୍ଠାରେ କିଛି କିଣାଯାଏ ନାହିଁ।</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">App Store ରୁ Balanced ପାଆନ୍ତୁ</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"or-IN","t":{"check":"ଟଙ୍କା ଦେଖିନିଅ","your_balance":"ତୁମର ବ୍ୟାଲେନ୍ସ","enter":"ବ୍ୟାଲେନ୍ସ ଲେଖ","example":"ଉଦାହରଣ: {p}","kg":"{k} କିଲୋ","total":"ମୋଟ ବାଟଖରା: {n}","total_tax":"ଟ୍ୟାକ୍ସ ପୂର୍ବରୁ, ବାଟଖରା: {n}","from_balance":"ବ୍ୟାଲେନ୍ସରୁ","from_card":"କାର୍ଡରୁ","plus_tax":"{p} + ଟ୍ୟାକ୍ସ","card":"କାର୍ଡରୁ {p} କଟିବ","card_tax":"କାର୍ଡରୁ ଅତି କମ୍‌ରେ {p} କଟିବ, ସାଥିରେ ଟ୍ୟାକ୍ସ","no_card":"କାର୍ଡରୁ କିଛି କଟିବ ନାହିଁ","zero":"ସମାନ। ବାକି {p}","no_plan":"ଏହି ଟଙ୍କାର ଉପାୟ ନାହିଁ","a_tax":"ଆମେରିକା ଓ କାନାଡାରେ ଦାମ ଉପରେ ଟ୍ୟାକ୍ସ ଯୋଗ ହୁଏ। ଆଗରୁ ଠିକ୍ ଜଣାପଡ଼େ ନାହିଁ, ତେଣୁ ବ୍ୟାଲେନ୍ସଠୁ ବଡ଼ ଗୋଟିଏ ବାଟଖରା ବ୍ୟବହାର ହୋଇ ବାକି କାର୍ଡରୁ କଟେ।"},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>ଏହା କିପରି କାମ କରେ</h2>
 <ol class="steps">

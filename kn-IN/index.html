@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">ನಿಮ್ಮ ಬ್ಯಾಲೆನ್ಸ್‌ನೊಂದಿಗೆ ಪ್ರಯತ್ನಿಸಿ</h2>
+<p>ನಿಮ್ಮ ಬ್ಯಾಲೆನ್ಸ್ ಟೈಪ್ ಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ ಸ್ಟೋರ್‌ನ ದೇಶವನ್ನು ಆರಿಸಿ. ಯಾವ ತೂಕಗಳನ್ನು ಖರೀದಿಸಬೇಕು, ನಿಮ್ಮ ಕರೆನ್ಸಿಯಲ್ಲಿ ಅವುಗಳ ಬೆಲೆ ಮತ್ತು ಕಾರ್ಡ್‌ನಿಂದ ಎಷ್ಟು ಹೋಗುತ್ತದೆ ಎಂದು ನೋಡುತ್ತೀರಿ. ಬ್ಯಾಲೆನ್ಸ್ ಯಾವಾಗಲೂ ಸರಿಯಾಗಿ 0 ಕ್ಕೆ ಮುಗಿಯುತ್ತದೆ.</p>
+<form id="calc" class="calcf" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">ಸ್ಟೋರ್‌ನ ದೇಶ</label>
+<select id="calc-sf" name="sf"><option value="AUS">ಆಸ್ಟ್ರೇಲಿಯಾ (AUD)</option><option value="IDN">ಇಂಡೋನೇಶಿಯಾ (IDR)</option><option value="ITA">ಇಟಲಿ (EUR)</option><option value="ISR">ಇಸ್ರೇಲ್ (ILS)</option><option value="UKR">ಉಕ್ರೈನ್ (USD)</option><option value="CAN">ಕೆನಡಾ (CAD)</option><option value="HRV">ಕ್ರೊಯೇಷಿಯಾ (EUR)</option><option value="GRC">ಗ್ರೀಸ್ (EUR)</option><option value="CHN">ಚೀನಾ (CNY)</option><option value="JPN">ಜಪಾನ್ (JPY)</option><option value="DEU">ಜರ್ಮನಿ (EUR)</option><option value="CZE">ಝೆಕಿಯಾ (CZK)</option><option value="DNK">ಡೆನ್ಮಾರ್ಕ್ (DKK)</option><option value="TUR">ತುರ್ಕಿಯೆ (TRY)</option><option value="TWN">ತೈವಾನ್ (TWD)</option><option value="THA">ಥೈಲ್ಯಾಂಡ್ (THB)</option><option value="KOR">ದಕ್ಷಿಣ ಕೊರಿಯಾ (KRW)</option><option value="NOR">ನಾರ್ವೆ (NOK)</option><option value="NLD">ನೆದರ್‌ಲ್ಯಾಂಡ್ಸ್ (EUR)</option><option value="PAK">ಪಾಕಿಸ್ತಾನ (PKR)</option><option value="PRT">ಪೋರ್ಚುಗಲ್ (EUR)</option><option value="POL">ಪೋಲ್ಯಾಂಡ್ (PLN)</option><option value="FIN">ಫಿನ್‌ಲ್ಯಾಂಡ್ (EUR)</option><option value="FRA">ಫ್ರಾನ್ಸ್ (EUR)</option><option value="BRA">ಬ್ರೆಜಿಲ್ (BRL)</option><option value="IND" selected>ಭಾರತ (INR)</option><option value="MYS">ಮಲೇಶಿಯಾ (MYR)</option><option value="MEX">ಮೆಕ್ಸಿಕೊ (MXN)</option><option value="GBR">ಯುನೈಟೆಡ್ ಕಿಂಗ್‌ಡಮ್ (GBP)</option><option value="USA">ಯುನೈಟೆಡ್ ಸ್ಟೇಟ್ಸ್ (USD)</option><option value="RUS">ರಷ್ಯಾ (RUB)</option><option value="ROU">ರೊಮೇನಿಯಾ (RON)</option><option value="VNM">ವಿಯೆಟ್ನಾಮ್ (VND)</option><option value="SAU">ಸೌದಿ ಅರೇಬಿಯಾ (SAR)</option><option value="ESP">ಸ್ಪೇನ್ (EUR)</option><option value="SVK">ಸ್ಲೊವಾಕಿಯಾ (EUR)</option><option value="SVN">ಸ್ಲೋವೇನಿಯಾ (EUR)</option><option value="SWE">ಸ್ವೀಡನ್ (SEK)</option><option value="HUN">ಹಂಗೇರಿ (HUF)</option></select></div>
+<div class="fld"><label for="calc-bal">ನಿನ್ನ ಬ್ಯಾಲೆನ್ಸ್</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">₹</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="199" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">ಮೊತ್ತ ನೋಡಿಕೋ</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">ಇವು ಸ್ಟೋರ್‌ನಲ್ಲಿ Balanced ತೂಕಗಳ ಈಗಿನ ಬೆಲೆಗಳು. ಆ್ಯಪ್ ಯಾವಾಗಲೂ ನಿಮ್ಮ ಸ್ವಂತ ಸ್ಟೋರ್‌ನ ಇತ್ತೀಚಿನ ಬೆಲೆಗಳನ್ನು ಬಳಸುತ್ತದೆ. ಈ ಪುಟದಲ್ಲಿ ಏನನ್ನೂ ಖರೀದಿಸಲಾಗುವುದಿಲ್ಲ.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">App Store ನಲ್ಲಿ Balanced ಪಡೆಯಿರಿ</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"kn-IN","t":{"check":"ಮೊತ್ತ ನೋಡಿಕೋ","your_balance":"ನಿನ್ನ ಬ್ಯಾಲೆನ್ಸ್","enter":"ಬ್ಯಾಲೆನ್ಸ್ ಬರೆ","example":"ಉದಾಹರಣೆ: {p}","kg":"{k} ಕೆ.ಜಿ","total":"ಒಟ್ಟು ತೂಕಗಳು: {n}","total_tax":"ಟ್ಯಾಕ್ಸ್ ಮೊದಲು, ತೂಕಗಳು: {n}","from_balance":"ಬ್ಯಾಲೆನ್ಸ್‌ನಿಂದ","from_card":"ಕಾರ್ಡ್‌ನಿಂದ","plus_tax":"{p} + ಟ್ಯಾಕ್ಸ್","card":"ಕಾರ್ಡ್‌ನಿಂದ {p} ಕಟ್ ಆಗುತ್ತೆ","card_tax":"ಕಾರ್ಡ್‌ನಿಂದ ಕನಿಷ್ಠ {p} ಕಟ್ ಆಗುತ್ತೆ, ಜೊತೆಗೆ ಟ್ಯಾಕ್ಸ್","no_card":"ಕಾರ್ಡ್‌ನಿಂದ ಏನೂ ಕಟ್ ಆಗಲ್ಲ","zero":"ಸಮ. ಉಳಿದದ್ದು {p}","no_plan":"ಈ ಮೊತ್ತಕ್ಕೆ ದಾರಿ ಇಲ್ಲ","a_tax":"ಅಮೆರಿಕ ಮತ್ತು ಕೆನಡಾದಲ್ಲಿ ಬೆಲೆಗೆ ಟ್ಯಾಕ್ಸ್ ಸೇರುತ್ತೆ. ಮೊದಲೇ ನಿಖರವಾಗಿ ಗೊತ್ತಿರಲ್ಲ, ಹಾಗಾಗಿ ಬ್ಯಾಲೆನ್ಸ್‌ಗಿಂತ ದೊಡ್ಡ ಒಂದು ತೂಕ ಬಳಸಿ ಉಳಿದದ್ದು ಕಾರ್ಡ್‌ನಿಂದ ಕಟ್ ಆಗುತ್ತೆ."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>ಇದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ</h2>
 <ol class="steps">

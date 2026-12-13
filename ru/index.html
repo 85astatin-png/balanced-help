@@ -113,6 +113,27 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Попробуй со своим балансом</h2>
+<p>Введи баланс и выбери страну магазина. Ты увидишь, какие гири купить, их цены в твоей валюте и сколько спишется с карты. Баланс всегда заканчивается ровно на 0.</p>
+<form id="calc" class="calcf after" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">Страна магазина</label>
+<select id="calc-sf" name="sf"><option value="AUS">Австралия (AUD)</option><option value="BRA">Бразилия (BRL)</option><option value="GBR">Великобритания (GBP)</option><option value="HUN">Венгрия (HUF)</option><option value="VNM">Вьетнам (VND)</option><option value="DEU">Германия (EUR)</option><option value="GRC">Греция (EUR)</option><option value="DNK">Дания (DKK)</option><option value="ISR">Израиль (ILS)</option><option value="IND">Индия (INR)</option><option value="IDN">Индонезия (IDR)</option><option value="ESP">Испания (EUR)</option><option value="ITA">Италия (EUR)</option><option value="CAN">Канада (CAD)</option><option value="CHN">Китай (CNY)</option><option value="MYS">Малайзия (MYR)</option><option value="MEX">Мексика (MXN)</option><option value="NLD">Нидерланды (EUR)</option><option value="NOR">Норвегия (NOK)</option><option value="PAK">Пакистан (PKR)</option><option value="POL">Польша (PLN)</option><option value="PRT">Португалия (EUR)</option><option value="KOR">Республика Корея (KRW)</option><option value="RUS" selected>Россия (RUB)</option><option value="ROU">Румыния (RON)</option><option value="SAU">Саудовская Аравия (SAR)</option><option value="SVK">Словакия (EUR)</option><option value="SVN">Словения (EUR)</option><option value="USA">Соединенные Штаты (USD)</option><option value="THA">Таиланд (THB)</option><option value="TWN">Тайвань (TWD)</option><option value="TUR">Турция (TRY)</option><option value="UKR">Украина (USD)</option><option value="FIN">Финляндия (EUR)</option><option value="FRA">Франция (EUR)</option><option value="HRV">Хорватия (EUR)</option><option value="CZE">Чехия (CZK)</option><option value="SWE">Швеция (SEK)</option><option value="JPN">Япония (JPY)</option></select></div>
+<div class="fld"><label for="calc-bal">Твой баланс</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">₽</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="215" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Проверь сумму</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">Это текущие цены гирь Balanced в магазине. Приложение всегда берёт живые цены из твоего магазина. На этой странице ничего не покупается.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Скачать Balanced в App Store</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"ru","t":{"check":"Проверь сумму","your_balance":"Твой баланс","enter":"Введи свой баланс","example":"Пример: {p}","kg":"{k} кг","total":"Итого, гирь: {n}","total_tax":"Без налога, гирь: {n}","from_balance":"С баланса","from_card":"С карты","plus_tax":"{p} + налог","card":"С карты спишется {p}","card_tax":"С карты спишется от {p} плюс налог","no_card":"С карты ничего не спишется","zero":"Равновесие. Остаток {p}","no_plan":"Для этой суммы нет варианта","a_tax":"В США и Канаде налог добавляется к цене. Точная сумма заранее неизвестна, поэтому берётся одна гиря больше баланса, а остаток спишут с карты."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+<section class="guides amounts"><h2>Планы для реальных сумм</h2><p class="sub">Остатки с подарочной карты или после возврата, рассчитанные тем же планировщиком, что и в приложении.</p><ul>
+<li><a href="ostatok-37-rubley.html"><b>Как потратить остаток 37 ₽ на балансе до 0</b></a><span>На балансе осталось 37 рублей с подарочной карты? Вот план, который доводит баланс ровно до 0, со всеми ценами.</span></li>
+<li><a href="ostatok-15-rubley.html"><b>Как потратить остаток 15 ₽ на балансе до 0</b></a><span>Осталось 15 рублей на балансе? Одна гиря стоит ровно 15 ₽. Вот план, после которого баланс ровно 0.</span></li>
+</ul></section>
 <section class="card">
 <h2>Как это работает</h2>
 <ol class="steps">

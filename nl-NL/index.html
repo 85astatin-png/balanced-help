@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Probeer het met je saldo</h2>
+<p>Typ je saldo en kies het land van je store. Je ziet welke gewichten je koopt, hun prijzen in je valuta en hoeveel je kaart betaalt. Het saldo eindigt altijd op precies 0.</p>
+<form id="calc" class="calcf" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">Land van de store</label>
+<select id="calc-sf" name="sf"><option value="AUS">Australië (AUD)</option><option value="BRA">Brazilië (BRL)</option><option value="CAN">Canada (CAD)</option><option value="CHN">China (CNY)</option><option value="DNK">Denemarken (DKK)</option><option value="DEU">Duitsland (EUR)</option><option value="FIN">Finland (EUR)</option><option value="FRA">Frankrijk (EUR)</option><option value="GRC">Griekenland (EUR)</option><option value="HUN">Hongarije (HUF)</option><option value="IND">India (INR)</option><option value="IDN">Indonesië (IDR)</option><option value="ISR">Israël (ILS)</option><option value="ITA">Italië (EUR)</option><option value="JPN">Japan (JPY)</option><option value="HRV">Kroatië (EUR)</option><option value="MYS">Maleisië (MYR)</option><option value="MEX">Mexico (MXN)</option><option value="NLD" selected>Nederland (EUR)</option><option value="NOR">Noorwegen (NOK)</option><option value="UKR">Oekraïne (USD)</option><option value="PAK">Pakistan (PKR)</option><option value="POL">Polen (PLN)</option><option value="PRT">Portugal (EUR)</option><option value="ROU">Roemenië (RON)</option><option value="RUS">Rusland (RUB)</option><option value="SAU">Saoedi-Arabië (SAR)</option><option value="SVN">Slovenië (EUR)</option><option value="SVK">Slowakije (EUR)</option><option value="ESP">Spanje (EUR)</option><option value="TWN">Taiwan (TWD)</option><option value="THA">Thailand (THB)</option><option value="CZE">Tsjechië (CZK)</option><option value="TUR">Turkije (TRY)</option><option value="GBR">Verenigd Koninkrijk (GBP)</option><option value="USA">Verenigde Staten (USD)</option><option value="VNM">Vietnam (VND)</option><option value="KOR">Zuid-Korea (KRW)</option><option value="SWE">Zweden (SEK)</option></select></div>
+<div class="fld"><label for="calc-bal">Je saldo</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">€</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="5,17" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Controleer het bedrag</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">De prijzen zijn de huidige storeprijzen van de gewichten van Balanced. De app gebruikt altijd de actuele prijzen uit je eigen store. Op deze pagina koop je niets.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Download Balanced in de App Store</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"nl-NL","t":{"check":"Controleer het bedrag","your_balance":"Je saldo","enter":"Vul je saldo in","example":"Voorbeeld: {p}","kg":"{k} kg","total":"Totaal, gewichten: {n}","total_tax":"Voor belasting, gewichten: {n}","from_balance":"Van je saldo","from_card":"Van je kaart","plus_tax":"{p} + belasting","card":"Er gaat {p} van je kaart af","card_tax":"Minstens {p} van je kaart, plus belasting","no_card":"Er gaat niets van je kaart af","zero":"In balans. {p} over","no_plan":"Geen plan voor dit bedrag","a_tax":"In de VS en Canada komt er belasting bovenop de prijs. Het exacte bedrag is vooraf niet bekend, dus er wordt één gewicht boven je saldo gebruikt en je kaart betaalt de rest."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>Zo werkt het</h2>
 <ol class="steps">

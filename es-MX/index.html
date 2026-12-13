@@ -113,6 +113,26 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Pruébalo con tu saldo</h2>
+<p>Escribe tu saldo y elige el país de tu tienda. Verás qué pesas comprar, sus precios en tu moneda y cuánto paga tu tarjeta. El saldo siempre termina en 0 exacto.</p>
+<form id="calc" class="calcf" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">País de la tienda</label>
+<select id="calc-sf" name="sf"><option value="DEU">Alemania (EUR)</option><option value="SAU">Arabia Saudita (SAR)</option><option value="AUS">Australia (AUD)</option><option value="BRA">Brasil (BRL)</option><option value="CAN">Canadá (CAD)</option><option value="CZE">Chequia (CZK)</option><option value="CHN">China (CNY)</option><option value="KOR">Corea del Sur (KRW)</option><option value="HRV">Croacia (EUR)</option><option value="DNK">Dinamarca (DKK)</option><option value="SVK">Eslovaquia (EUR)</option><option value="SVN">Eslovenia (EUR)</option><option value="ESP">España (EUR)</option><option value="USA">Estados Unidos (USD)</option><option value="FIN">Finlandia (EUR)</option><option value="FRA">Francia (EUR)</option><option value="GRC">Grecia (EUR)</option><option value="HUN">Hungría (HUF)</option><option value="IND">India (INR)</option><option value="IDN">Indonesia (IDR)</option><option value="ISR">Israel (ILS)</option><option value="ITA">Italia (EUR)</option><option value="JPN">Japón (JPY)</option><option value="MYS">Malasia (MYR)</option><option value="MEX" selected>México (MXN)</option><option value="NOR">Noruega (NOK)</option><option value="NLD">Países Bajos (EUR)</option><option value="PAK">Pakistán (PKR)</option><option value="POL">Polonia (PLN)</option><option value="PRT">Portugal (EUR)</option><option value="GBR">Reino Unido (GBP)</option><option value="ROU">Rumania (RON)</option><option value="RUS">Rusia (RUB)</option><option value="SWE">Suecia (SEK)</option><option value="THA">Tailandia (THB)</option><option value="TWN">Taiwán (TWD)</option><option value="TUR">Turquía (TRY)</option><option value="UKR">Ucrania (USD)</option><option value="VNM">Vietnam (VND)</option></select></div>
+<div class="fld"><label for="calc-bal">Tu saldo</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">$</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="67.00" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Revisa el monto</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">Los precios son los precios actuales de las pesas de Balanced en la tienda. La app siempre usa los precios en vivo de tu propia tienda. En esta página no se compra nada.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Descargar Balanced en el App Store</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"es-MX","t":{"check":"Revisa el monto","your_balance":"Tu saldo","enter":"Introduce tu saldo","example":"Ejemplo: {p}","kg":"{k} kg","total":"Total, pesas: {n}","total_tax":"Antes de impuestos, pesas: {n}","from_balance":"Del saldo","from_card":"De tu tarjeta","plus_tax":"{p} + impuestos","card":"Se cargan {p} a tu tarjeta","card_tax":"Al menos {p} a tu tarjeta, más impuestos","no_card":"No se carga nada a tu tarjeta","zero":"Equilibrado. Quedan {p}","no_plan":"No hay plan para este monto","a_tax":"En EE. UU. y Canadá se suman impuestos al precio. El monto exacto no se conoce de antemano, así que se usa una pesa mayor que tu saldo y tu tarjeta paga el resto."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+<section class="guides amounts"><h2>Planes para montos reales</h2><p class="sub">Centavos que quedaron de una tarjeta de regalo o crédito en la tienda, calculados con el mismo planificador de la app.</p><ul>
+<li><a href="saldo-3-50-pesos.html"><b>Cómo gastar un saldo de $3.50 MXN de tarjeta de regalo hasta 0</b></a><span>¿Te quedaron $3.50 de una tarjeta de regalo o crédito en la tienda? Este es el plan que deja el saldo en 0 exacto, con cada precio.</span></li>
+</ul></section>
 <section class="card">
 <h2>Cómo funciona</h2>
 <ol class="steps">

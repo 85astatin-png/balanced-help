@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Δοκίμασέ το με το υπόλοιπό σου</h2>
+<p>Γράψε το υπόλοιπό σου και διάλεξε τη χώρα του καταστήματός σου. Βλέπεις ποια βαρίδια να αγοράσεις, τις τιμές τους στο νόμισμά σου και πόσα πληρώνει η κάρτα. Το υπόλοιπο καταλήγει πάντα ακριβώς στο 0.</p>
+<form id="calc" class="calcf after" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">Χώρα καταστήματος</label>
+<select id="calc-sf" name="sf"><option value="AUS">Αυστραλία (AUD)</option><option value="VNM">Βιετνάμ (VND)</option><option value="BRA">Βραζιλία (BRL)</option><option value="FRA">Γαλλία (EUR)</option><option value="DEU">Γερμανία (EUR)</option><option value="DNK">Δανία (DKK)</option><option value="GRC" selected>Ελλάδα (EUR)</option><option value="USA">Ηνωμένες Πολιτείες (USD)</option><option value="GBR">Ηνωμένο Βασίλειο (GBP)</option><option value="JPN">Ιαπωνία (JPY)</option><option value="IND">Ινδία (INR)</option><option value="IDN">Ινδονησία (IDR)</option><option value="ESP">Ισπανία (EUR)</option><option value="ISR">Ισραήλ (ILS)</option><option value="ITA">Ιταλία (EUR)</option><option value="CAN">Καναδάς (CAD)</option><option value="NLD">Κάτω Χώρες (EUR)</option><option value="CHN">Κίνα (CNY)</option><option value="HRV">Κροατία (EUR)</option><option value="MYS">Μαλαισία (MYR)</option><option value="MEX">Μεξικό (MXN)</option><option value="NOR">Νορβηγία (NOK)</option><option value="KOR">Νότια Κορέα (KRW)</option><option value="HUN">Ουγγαρία (HUF)</option><option value="UKR">Ουκρανία (USD)</option><option value="PAK">Πακιστάν (PKR)</option><option value="POL">Πολωνία (PLN)</option><option value="PRT">Πορτογαλία (EUR)</option><option value="ROU">Ρουμανία (RON)</option><option value="RUS">Ρωσία (RUB)</option><option value="SAU">Σαουδική Αραβία (SAR)</option><option value="SVK">Σλοβακία (EUR)</option><option value="SVN">Σλοβενία (EUR)</option><option value="SWE">Σουηδία (SEK)</option><option value="TWN">Ταϊβάν (TWD)</option><option value="THA">Ταϊλάνδη (THB)</option><option value="TUR">Τουρκία (TRY)</option><option value="CZE">Τσεχία (CZK)</option><option value="FIN">Φινλανδία (EUR)</option></select></div>
+<div class="fld"><label for="calc-bal">Το υπόλοιπό σου</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">€</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="5,17" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Έλεγξε το ποσό</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">Οι τιμές είναι οι τρέχουσες τιμές των βαριδιών του Balanced στο κατάστημα. Η εφαρμογή χρησιμοποιεί πάντα τις ζωντανές τιμές του δικού σου καταστήματος. Σε αυτή τη σελίδα δεν αγοράζεται τίποτα.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Κατέβασε το Balanced από το App Store</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"el","t":{"check":"Έλεγξε το ποσό","your_balance":"Το υπόλοιπό σου","enter":"Γράψε το υπόλοιπό σου","example":"Παράδειγμα: {p}","kg":"{k} kg","total":"Σύνολο, βαρίδια: {n}","total_tax":"Πριν τον φόρο, βαρίδια: {n}","from_balance":"Από το υπόλοιπο","from_card":"Από την κάρτα","plus_tax":"{p} + φόρος","card":"Χρεώνονται {p} στην κάρτα","card_tax":"Χρεώνονται τουλάχιστον {p} στην κάρτα, συν φόρος","no_card":"Τίποτα δεν χρεώνεται στην κάρτα","zero":"Ισορροπία. Απομένουν {p}","no_plan":"Δεν υπάρχει σχέδιο για αυτό το ποσό","a_tax":"Στις ΗΠΑ και στον Καναδά ο φόρος προστίθεται στην τιμή. Το ακριβές ποσό δεν είναι γνωστό από πριν, γι' αυτό χρησιμοποιείται ένα βαρίδι μεγαλύτερο από το υπόλοιπο και τη διαφορά την πληρώνει η κάρτα."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>Πώς λειτουργεί</h2>
 <ol class="steps">

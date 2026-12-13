@@ -71,3 +71,35 @@ footer a{color:var(--tag)}
 .guides li span{font-size:15px;opacity:.85}
 .guide h2{margin-top:28px}
 .cta{text-align:center}
+.calc .calcf{display:grid;grid-template-columns:1fr;gap:12px;margin-top:14px}
+@media (min-width:560px){.calc .calcf{grid-template-columns:1fr 1fr}.calc .go,.calc .perr{grid-column:1/-1}}
+.fld{display:flex;flex-direction:column;gap:6px;min-width:0}
+.fld label{font-weight:600;font-size:15px}
+.fld select,.amt{min-height:52px;border:2px solid var(--iron);border-radius:12px;background:#f4f8f6;font:600 18px/1.2 var(--text);color:var(--ink)}
+.fld select{width:100%;padding:8px 12px}
+.amt{display:flex;align-items:center;gap:6px;padding:0 14px;direction:ltr}
+.amt span{font:600 22px/1 var(--disp);color:var(--enamel2);flex:none}
+.calcf.after .amt span{order:2}
+.amt input{flex:1;min-width:0;border:0;background:transparent;font:600 24px/1.2 var(--disp);color:var(--ink);padding:10px 0}
+.calcf.after .amt input{text-align:end}
+.fld select:focus-visible,.amt:focus-within,.btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.amt input:focus{outline:none}
+.calc .go{width:100%;cursor:pointer}
+.perr{color:#9b2b1f;font-weight:600}
+.pout:not(:empty){margin-top:16px;padding:14px 16px;border:2px solid var(--iron);border-radius:12px;background:#f4f8f6}
+.pstate{font:600 22px/1.2 var(--disp)}
+.pstate.ok{color:var(--enamel2)}
+.pstate.no{color:#9b2b1f}
+.psub{margin-top:4px;color:var(--soft)}
+.plines{list-style:none;padding:0;display:grid;gap:8px;margin-block:12px}
+.plines li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;background:#fff;border:2px solid #9fb3aa;border-radius:10px}
+.plines .kg{font:600 17px/1 var(--disp);background:var(--tag);border:2px solid var(--iron);border-radius:8px;padding:6px 10px}
+.plines .qp{font-weight:600;direction:ltr;unicode-bidi:isolate}
+.psum{display:grid;gap:4px;border-top:1px solid #c9d6d0;padding-top:10px}
+.psum div{display:flex;justify-content:space-between;gap:10px}
+.psum dt{color:var(--soft)}
+.psum dd{font-weight:600;margin:0;unicode-bidi:isolate}
+.ptax{margin-top:10px;font-size:15px;color:var(--soft)}
+.calc .cta{margin-top:16px}
+.amounts .sub{margin:-4px 0 12px;color:var(--soft)}
+.amount .list{padding-inline-start:26px}

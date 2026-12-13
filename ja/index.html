@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">あなたの残高で試す</h2>
+<p>残高を入力し、ストアの国を選んでください。買う分銅、あなたの通貨での価格、カードで払う金額がわかります。残高はいつもぴったり0で終わります。</p>
+<form id="calc" class="calcf" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">ストアの国</label>
+<select id="calc-sf" name="sf"><option value="USA">アメリカ合衆国 (USD)</option><option value="GBR">イギリス (GBP)</option><option value="ISR">イスラエル (ILS)</option><option value="ITA">イタリア (EUR)</option><option value="IND">インド (INR)</option><option value="IDN">インドネシア (IDR)</option><option value="UKR">ウクライナ (USD)</option><option value="AUS">オーストラリア (AUD)</option><option value="NLD">オランダ (EUR)</option><option value="CAN">カナダ (CAD)</option><option value="GRC">ギリシャ (EUR)</option><option value="HRV">クロアチア (EUR)</option><option value="SAU">サウジアラビア (SAR)</option><option value="SWE">スウェーデン (SEK)</option><option value="ESP">スペイン (EUR)</option><option value="SVK">スロバキア (EUR)</option><option value="SVN">スロベニア (EUR)</option><option value="THA">タイ (THB)</option><option value="CZE">チェコ (CZK)</option><option value="DNK">デンマーク (DKK)</option><option value="DEU">ドイツ (EUR)</option><option value="TUR">トルコ (TRY)</option><option value="NOR">ノルウェー (NOK)</option><option value="PAK">パキスタン (PKR)</option><option value="HUN">ハンガリー (HUF)</option><option value="FIN">フィンランド (EUR)</option><option value="BRA">ブラジル (BRL)</option><option value="FRA">フランス (EUR)</option><option value="VNM">ベトナム (VND)</option><option value="POL">ポーランド (PLN)</option><option value="PRT">ポルトガル (EUR)</option><option value="MYS">マレーシア (MYR)</option><option value="MEX">メキシコ (MXN)</option><option value="ROU">ルーマニア (RON)</option><option value="RUS">ロシア (RUB)</option><option value="KOR">韓国 (KRW)</option><option value="TWN">台湾 (TWD)</option><option value="CHN">中国 (CNY)</option><option value="JPN" selected>日本 (JPY)</option></select></div>
+<div class="fld"><label for="calc-bal">あなたの残高</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">￥</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="670" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">金額を確認</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">価格はストアでのBalancedの分銅の現在の価格です。アプリは常にあなたのストアの最新価格を使います。このページでは何も購入されません。</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">App StoreでBalancedを入手</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"ja","t":{"check":"金額を確認","your_balance":"あなたの残高","enter":"残高を入力","example":"例：{p}","kg":"{k} kg","total":"合計（分銅 {n} 個）","total_tax":"税別（分銅 {n} 個）","from_balance":"残高から","from_card":"カードから","plus_tax":"{p} + 税","card":"{p} がカードに請求されます","card_tax":"カードに {p} 以上請求、別途税","no_card":"カードへの請求はありません","zero":"つり合いました。残り {p}","no_plan":"この金額に合う組み合わせがありません","a_tax":"アメリカとカナダでは価格に税が加わります。税額は事前にわからないため、残高より大きい分銅をひとつ使い、残りはカードで支払います。"},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>使い方</h2>
 <ol class="steps">

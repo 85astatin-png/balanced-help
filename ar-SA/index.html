@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">جرّبه برصيدك</h2>
+<p>اكتب رصيدك واختر دولة متجرك. سترى الوزنات التي تشتريها وأسعارها بعملتك والمبلغ الذي تدفعه بطاقتك. ينتهي الرصيد دائمًا عند 0 تمامًا.</p>
+<form id="calc" class="calcf after" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">دولة المتجر</label>
+<select id="calc-sf" name="sf"><option value="ESP">إسبانيا (EUR)</option><option value="AUS">أستراليا (AUD)</option><option value="ISR">إسرائيل (ILS)</option><option value="BRA">البرازيل (BRL)</option><option value="PRT">البرتغال (EUR)</option><option value="CZE">التشيك (CZK)</option><option value="DNK">الدانمرك (DKK)</option><option value="SWE">السويد (SEK)</option><option value="CHN">الصين (CNY)</option><option value="DEU">ألمانيا (EUR)</option><option value="MEX">المكسيك (MXN)</option><option value="SAU" selected>المملكة العربية السعودية (SAR)</option><option value="GBR">المملكة المتحدة (GBP)</option><option value="NOR">النرويج (NOK)</option><option value="IND">الهند (INR)</option><option value="USA">الولايات المتحدة (USD)</option><option value="JPN">اليابان (JPY)</option><option value="GRC">اليونان (EUR)</option><option value="IDN">إندونيسيا (IDR)</option><option value="UKR">أوكرانيا (USD)</option><option value="ITA">إيطاليا (EUR)</option><option value="PAK">باكستان (PKR)</option><option value="POL">بولندا (PLN)</option><option value="THA">تايلاند (THB)</option><option value="TWN">تايوان (TWD)</option><option value="TUR">تركيا (TRY)</option><option value="RUS">روسيا (RUB)</option><option value="ROU">رومانيا (RON)</option><option value="SVK">سلوفاكيا (EUR)</option><option value="SVN">سلوفينيا (EUR)</option><option value="FRA">فرنسا (EUR)</option><option value="FIN">فنلندا (EUR)</option><option value="VNM">فيتنام (VND)</option><option value="HRV">كرواتيا (EUR)</option><option value="CAN">كندا (CAD)</option><option value="KOR">كوريا الجنوبية (KRW)</option><option value="MYS">ماليزيا (MYR)</option><option value="HUN">هنغاريا (HUF)</option><option value="NLD">هولندا (EUR)</option></select></div>
+<div class="fld"><label for="calc-bal">رصيدك</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">ر.س.</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="18.43" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">تحقق من المبلغ</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">هذه هي الأسعار الحالية لوزنات Balanced في المتجر. يستخدم التطبيق دائمًا الأسعار المباشرة من متجرك. لا يُشترى أي شيء في هذه الصفحة.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">حمّل Balanced من App Store</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"ar-SA","t":{"check":"تحقق من المبلغ","your_balance":"رصيدك","enter":"أدخل رصيدك","example":"مثال: {p}","kg":"{k} كغ","total":"الإجمالي، الأوزان: {n}","total_tax":"قبل الضريبة، الأوزان: {n}","from_balance":"من الرصيد","from_card":"من بطاقتك","plus_tax":"{p} + ضريبة","card":"سيُخصم {p} من بطاقتك","card_tax":"سيُخصم {p} على الأقل من بطاقتك مع الضريبة","no_card":"لن يُخصم شيء من بطاقتك","zero":"تم التوازن. المتبقي {p}","no_plan":"لا توجد خطة لهذا المبلغ","a_tax":"في الولايات المتحدة وكندا تُضاف الضريبة إلى السعر. لا يُعرف مبلغها مسبقًا، لذا تُستخدم وزنة واحدة أكبر من رصيدك وتدفع بطاقتك الباقي."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>كيف يعمل</h2>
 <ol class="steps">

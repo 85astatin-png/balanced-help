@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">내 잔액으로 해 보기</h2>
+<p>잔액을 입력하고 스토어 국가를 고르세요. 어떤 추를 살지, 내 통화로 된 가격, 카드로 내는 금액을 볼 수 있어요. 잔액은 언제나 정확히 0으로 끝나요.</p>
+<form id="calc" class="calcf" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">스토어 국가</label>
+<select id="calc-sf" name="sf"><option value="GRC">그리스 (EUR)</option><option value="NLD">네덜란드 (EUR)</option><option value="NOR">노르웨이 (NOK)</option><option value="TWN">대만 (TWD)</option><option value="KOR" selected>대한민국 (KRW)</option><option value="DNK">덴마크 (DKK)</option><option value="DEU">독일 (EUR)</option><option value="RUS">러시아 (RUB)</option><option value="ROU">루마니아 (RON)</option><option value="MYS">말레이시아 (MYR)</option><option value="MEX">멕시코 (MXN)</option><option value="USA">미국 (USD)</option><option value="VNM">베트남 (VND)</option><option value="BRA">브라질 (BRL)</option><option value="SAU">사우디아라비아 (SAR)</option><option value="SWE">스웨덴 (SEK)</option><option value="ESP">스페인 (EUR)</option><option value="SVK">슬로바키아 (EUR)</option><option value="SVN">슬로베니아 (EUR)</option><option value="GBR">영국 (GBP)</option><option value="AUS">오스트레일리아 (AUD)</option><option value="UKR">우크라이나 (USD)</option><option value="ISR">이스라엘 (ILS)</option><option value="ITA">이탈리아 (EUR)</option><option value="IND">인도 (INR)</option><option value="IDN">인도네시아 (IDR)</option><option value="JPN">일본 (JPY)</option><option value="CHN">중국 (CNY)</option><option value="CZE">체코 (CZK)</option><option value="CAN">캐나다 (CAD)</option><option value="HRV">크로아티아 (EUR)</option><option value="THA">태국 (THB)</option><option value="TUR">튀르키예 (TRY)</option><option value="PAK">파키스탄 (PKR)</option><option value="PRT">포르투갈 (EUR)</option><option value="POL">폴란드 (PLN)</option><option value="FRA">프랑스 (EUR)</option><option value="FIN">핀란드 (EUR)</option><option value="HUN">헝가리 (HUF)</option></select></div>
+<div class="fld"><label for="calc-bal">내 잔액</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">₩</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="4760" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">금액 확인</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">스토어에 있는 Balanced 추의 현재 가격이에요. 앱은 항상 내 스토어의 실시간 가격을 써요. 이 페이지에서는 아무것도 구매되지 않아요.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">App Store에서 Balanced 받기</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"ko","t":{"check":"금액 확인","your_balance":"내 잔액","enter":"잔액을 입력하세요","example":"예: {p}","kg":"{k} kg","total":"합계(추 {n}개)","total_tax":"세금 제외(추 {n}개)","from_balance":"잔액에서","from_card":"카드에서","plus_tax":"{p} + 세금","card":"카드에서 {p} 결제돼요","card_tax":"카드에서 최소 {p} 결제, 세금 별도","no_card":"카드에서 빠져나가지 않아요","zero":"균형 완료. 남은 금액 {p}","no_plan":"이 금액에 맞는 방법이 없어요","a_tax":"미국과 캐나다에서는 가격에 세금이 붙어요. 세금은 미리 정확히 알 수 없어서 잔액보다 큰 추 하나를 쓰고, 나머지는 카드로 결제돼요."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>사용 방법</h2>
 <ol class="steps">

@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Спробуй зі своїм балансом</h2>
+<p>Введи баланс і вибери країну магазину. Ти побачиш, які гирі купити, їхні ціни у твоїй валюті та скільки спишеться з картки. Баланс завжди закінчується рівно на 0.</p>
+<form id="calc" class="calcf after" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">Країна магазину</label>
+<select id="calc-sf" name="sf"><option value="AUS">Австралія (AUD)</option><option value="BRA">Бразилія (BRL)</option><option value="GBR">Велика Британія (GBP)</option><option value="VNM">Вʼєтнам (VND)</option><option value="GRC">Греція (EUR)</option><option value="DNK">Данія (DKK)</option><option value="ISR">Ізраїль (ILS)</option><option value="IND">Індія (INR)</option><option value="IDN">Індонезія (IDR)</option><option value="ESP">Іспанія (EUR)</option><option value="ITA">Італія (EUR)</option><option value="CAN">Канада (CAD)</option><option value="CHN">Китай (CNY)</option><option value="MYS">Малайзія (MYR)</option><option value="MEX">Мексика (MXN)</option><option value="NLD">Нідерланди (EUR)</option><option value="DEU">Німеччина (EUR)</option><option value="NOR">Норвегія (NOK)</option><option value="PAK">Пакистан (PKR)</option><option value="KOR">Південна Корея (KRW)</option><option value="POL">Польща (PLN)</option><option value="PRT">Португалія (EUR)</option><option value="RUS">Росія (RUB)</option><option value="ROU">Румунія (RON)</option><option value="SAU">Саудівська Аравія (SAR)</option><option value="SVK">Словаччина (EUR)</option><option value="SVN">Словенія (EUR)</option><option value="USA">Сполучені Штати (USD)</option><option value="THA">Таїланд (THB)</option><option value="TWN">Тайвань (TWD)</option><option value="TUR">Туреччина (TRY)</option><option value="HUN">Угорщина (HUF)</option><option value="UKR" selected>Україна (USD)</option><option value="FIN">Фінляндія (EUR)</option><option value="FRA">Франція (EUR)</option><option value="HRV">Хорватія (EUR)</option><option value="CZE">Чехія (CZK)</option><option value="SWE">Швеція (SEK)</option><option value="JPN">Японія (JPY)</option></select></div>
+<div class="fld"><label for="calc-bal">Твій баланс</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">$</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="5,17" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Перевір суму</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">Це поточні ціни гир Balanced у магазині. Застосунок завжди бере актуальні ціни з твого магазину. На цій сторінці нічого не купується.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Завантажити Balanced з App Store</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"uk","t":{"check":"Перевір суму","your_balance":"Твій баланс","enter":"Введи свій баланс","example":"Приклад: {p}","kg":"{k} кг","total":"Разом, гир: {n}","total_tax":"Без податку, гир: {n}","from_balance":"З балансу","from_card":"З картки","plus_tax":"{p} + податок","card":"З картки спишеться {p}","card_tax":"З картки спишеться від {p} плюс податок","no_card":"З картки нічого не спишеться","zero":"Рівновага. Залишок {p}","no_plan":"Для цієї суми немає варіанта","a_tax":"У США та Канаді податок додається до ціни. Точна сума наперед невідома, тому береться одна гиря більша за баланс, а решту спишуть з картки."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>Як це працює</h2>
 <ol class="steps">

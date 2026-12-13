@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Thử với số dư của bạn</h2>
+<p>Nhập số dư và chọn quốc gia của cửa hàng. Bạn sẽ thấy cần mua quả cân nào, giá bằng tiền tệ của bạn và thẻ phải trả bao nhiêu. Số dư luôn về đúng 0.</p>
+<form id="calc" class="calcf after" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">Quốc gia của cửa hàng</label>
+<select id="calc-sf" name="sf"><option value="SAU">Ả Rập Xê-út (SAR)</option><option value="IND">Ấn Độ (INR)</option><option value="POL">Ba Lan (PLN)</option><option value="PRT">Bồ Đào Nha (EUR)</option><option value="BRA">Brazil (BRL)</option><option value="CAN">Canada (CAD)</option><option value="HRV">Croatia (EUR)</option><option value="TWN">Đài Loan (TWD)</option><option value="DNK">Đan Mạch (DKK)</option><option value="DEU">Đức (EUR)</option><option value="NLD">Hà Lan (EUR)</option><option value="KOR">Hàn Quốc (KRW)</option><option value="USA">Hoa Kỳ (USD)</option><option value="HUN">Hungary (HUF)</option><option value="GRC">Hy Lạp (EUR)</option><option value="IDN">Indonesia (IDR)</option><option value="ISR">Israel (ILS)</option><option value="ITA">Italy (EUR)</option><option value="MYS">Malaysia (MYR)</option><option value="MEX">Mexico (MXN)</option><option value="NOR">Na Uy (NOK)</option><option value="RUS">Nga (RUB)</option><option value="JPN">Nhật Bản (JPY)</option><option value="PAK">Pakistan (PKR)</option><option value="FRA">Pháp (EUR)</option><option value="FIN">Phần Lan (EUR)</option><option value="ROU">Romania (RON)</option><option value="CZE">Séc (CZK)</option><option value="SVK">Slovakia (EUR)</option><option value="SVN">Slovenia (EUR)</option><option value="ESP">Tây Ban Nha (EUR)</option><option value="THA">Thái Lan (THB)</option><option value="TUR">Thổ Nhĩ Kỳ (TRY)</option><option value="SWE">Thụy Điển (SEK)</option><option value="CHN">Trung Quốc (CNY)</option><option value="AUS">Úc (AUD)</option><option value="UKR">Ukraina (USD)</option><option value="VNM" selected>Việt Nam (VND)</option><option value="GBR">Vương quốc Anh (GBP)</option></select></div>
+<div class="fld"><label for="calc-bal">Số dư của bạn</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">₫</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="67000" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Kiểm tra số tiền</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">Đây là giá hiện tại của các quả cân Balanced trong cửa hàng. Ứng dụng luôn dùng giá trực tiếp từ cửa hàng của bạn. Trang này không mua gì cả.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Tải Balanced trên App Store</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"vi","t":{"check":"Kiểm tra số tiền","your_balance":"Số dư của bạn","enter":"Nhập số dư của bạn","example":"Ví dụ: {p}","kg":"{k} kg","total":"Tổng, quả cân: {n}","total_tax":"Chưa thuế, quả cân: {n}","from_balance":"Từ số dư","from_card":"Từ thẻ của bạn","plus_tax":"{p} + thuế","card":"Thẻ của bạn bị trừ {p}","card_tax":"Thẻ bị trừ ít nhất {p}, cộng thuế","no_card":"Không trừ tiền thẻ của bạn","zero":"Cân bằng rồi. Còn lại {p}","no_plan":"Không có cách cho số tiền này","a_tax":"Ở Mỹ và Canada, thuế được cộng vào giá. Không biết trước chính xác số thuế, nên ứng dụng dùng một quả cân lớn hơn số dư và thẻ trả phần còn lại."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>Cách hoạt động</h2>
 <ol class="steps">

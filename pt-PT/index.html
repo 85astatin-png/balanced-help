@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Experimenta com o teu saldo</h2>
+<p>Escreve o teu saldo e escolhe o país da tua loja. Vês que pesos comprar, os preços na tua moeda e quanto paga o teu cartão. O saldo acaba sempre em 0 exato.</p>
+<form id="calc" class="calcf after" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">País da loja</label>
+<select id="calc-sf" name="sf"><option value="DEU">Alemanha (EUR)</option><option value="SAU">Arábia Saudita (SAR)</option><option value="AUS">Austrália (AUD)</option><option value="BRA">Brasil (BRL)</option><option value="CAN">Canadá (CAD)</option><option value="CZE">Chéquia (CZK)</option><option value="CHN">China (CNY)</option><option value="KOR">Coreia do Sul (KRW)</option><option value="HRV">Croácia (EUR)</option><option value="DNK">Dinamarca (DKK)</option><option value="SVK">Eslováquia (EUR)</option><option value="SVN">Eslovénia (EUR)</option><option value="ESP">Espanha (EUR)</option><option value="USA">Estados Unidos (USD)</option><option value="FIN">Finlândia (EUR)</option><option value="FRA">França (EUR)</option><option value="GRC">Grécia (EUR)</option><option value="HUN">Hungria (HUF)</option><option value="IND">Índia (INR)</option><option value="IDN">Indonésia (IDR)</option><option value="ISR">Israel (ILS)</option><option value="ITA">Itália (EUR)</option><option value="JPN">Japão (JPY)</option><option value="MYS">Malásia (MYR)</option><option value="MEX">México (MXN)</option><option value="NOR">Noruega (NOK)</option><option value="NLD">Países Baixos (EUR)</option><option value="PAK">Paquistão (PKR)</option><option value="POL">Polónia (PLN)</option><option value="PRT" selected>Portugal (EUR)</option><option value="GBR">Reino Unido (GBP)</option><option value="ROU">Roménia (RON)</option><option value="RUS">Rússia (RUB)</option><option value="SWE">Suécia (SEK)</option><option value="THA">Tailândia (THB)</option><option value="TWN">Taiwan (TWD)</option><option value="TUR">Turquia (TRY)</option><option value="UKR">Ucrânia (USD)</option><option value="VNM">Vietname (VND)</option></select></div>
+<div class="fld"><label for="calc-bal">O teu saldo</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">€</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="5,17" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Confirma o valor</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">Os preços são os preços atuais dos pesos do Balanced na loja. A app usa sempre os preços em tempo real da tua própria loja. Nesta página não se compra nada.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Descarrega o Balanced na App Store</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"pt-PT","t":{"check":"Confirma o valor","your_balance":"O teu saldo","enter":"Introduz o teu saldo","example":"Exemplo: {p}","kg":"{k} kg","total":"Total, pesos: {n}","total_tax":"Antes do imposto, pesos: {n}","from_balance":"Do saldo","from_card":"Do teu cartão","plus_tax":"{p} + imposto","card":"{p} vão para o teu cartão","card_tax":"Pelo menos {p} no teu cartão, mais imposto","no_card":"Nada vai para o teu cartão","zero":"Equilibrado. Sobram {p}","no_plan":"Sem plano para esse valor","a_tax":"Nos EUA e no Canadá, o imposto é somado ao preço. O valor exato não é conhecido antes, por isso usa-se um peso maior que o teu saldo e o teu cartão paga o resto."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>Como funciona</h2>
 <ol class="steps">

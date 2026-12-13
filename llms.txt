@@ -35,6 +35,19 @@ Balanced works wherever your store offers it, in 50 languages. Prices come from 
 - [How to spend your Apple Account balance down to exactly 0](https://balancedzero.com/en-US/spend-balance-to-zero.html): Find in-app purchases whose prices add up to your exact Apple Account balance, so nothing is left over and no card is needed.
 - [Only a few cents left on your Apple Account? How to use them up](https://balancedzero.com/en-US/leftover-cents.html): What to do with a tiny leftover Apple Account balance, like a few cents from a gift card, and how to clear it to exactly 0.
 
+## Real amounts
+- [How to spend a $0.37 gift card balance down to 0](https://balancedzero.com/en-US/gift-card-balance-0-37.html)
+- [How to spend a $2.00 gift card balance down to 0](https://balancedzero.com/en-US/gift-card-balance-2-00.html)
+- [How to spend a $4.63 gift card balance down to 0](https://balancedzero.com/en-US/gift-card-balance-4-63.html)
+- [23,15 TL hediye kartı bakiyesi tam 0'a nasıl indirilir](https://balancedzero.com/tr/23-15-tl-bakiye.html)
+- [0,09 TL kalan bakiye nasıl sıfırlanır](https://balancedzero.com/tr/0-09-tl-bakiye.html)
+- [62,10 TL hediye kartı bakiyesi tam 0'a nasıl indirilir](https://balancedzero.com/tr/62-10-tl-bakiye.html)
+- [Как потратить остаток 37 ₽ на балансе до 0](https://balancedzero.com/ru/ostatok-37-rubley.html)
+- [Как потратить остаток 15 ₽ на балансе до 0](https://balancedzero.com/ru/ostatok-15-rubley.html)
+- [Como zerar um saldo de R$ 0,37 de vale-presente](https://balancedzero.com/pt-BR/saldo-r-0-37.html)
+- [Como zerar um saldo de R$ 3,50 de vale-presente](https://balancedzero.com/pt-BR/saldo-r-3-50.html)
+- [Cómo gastar un saldo de $3.50 MXN de tarjeta de regalo hasta 0](https://balancedzero.com/es-MX/saldo-3-50-pesos.html)
+
 ## Pages
 - [Help (English)](https://balancedzero.com/en-US/index.html)
 - [Support](https://balancedzero.com/en-US/support.html)

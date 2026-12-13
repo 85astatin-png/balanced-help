@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Vyzkoušej to se svým zůstatkem</h2>
+<p>Zadej zůstatek a vyber zemi svého obchodu. Uvidíš, která závaží koupit, jejich ceny v tvé měně a kolik zaplatí karta. Zůstatek vždy skončí přesně na 0.</p>
+<form id="calc" class="calcf after" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">Země obchodu</label>
+<select id="calc-sf" name="sf"><option value="AUS">Austrálie (AUD)</option><option value="BRA">Brazílie (BRL)</option><option value="CZE" selected>Česko (CZK)</option><option value="CHN">Čína (CNY)</option><option value="DNK">Dánsko (DKK)</option><option value="FIN">Finsko (EUR)</option><option value="FRA">Francie (EUR)</option><option value="HRV">Chorvatsko (EUR)</option><option value="IND">Indie (INR)</option><option value="IDN">Indonésie (IDR)</option><option value="ITA">Itálie (EUR)</option><option value="ISR">Izrael (ILS)</option><option value="JPN">Japonsko (JPY)</option><option value="KOR">Jižní Korea (KRW)</option><option value="CAN">Kanada (CAD)</option><option value="HUN">Maďarsko (HUF)</option><option value="MYS">Malajsie (MYR)</option><option value="MEX">Mexiko (MXN)</option><option value="DEU">Německo (EUR)</option><option value="NLD">Nizozemsko (EUR)</option><option value="NOR">Norsko (NOK)</option><option value="PAK">Pákistán (PKR)</option><option value="POL">Polsko (PLN)</option><option value="PRT">Portugalsko (EUR)</option><option value="ROU">Rumunsko (RON)</option><option value="RUS">Rusko (RUB)</option><option value="GRC">Řecko (EUR)</option><option value="SAU">Saúdská Arábie (SAR)</option><option value="SVK">Slovensko (EUR)</option><option value="SVN">Slovinsko (EUR)</option><option value="GBR">Spojené království (GBP)</option><option value="USA">Spojené státy (USD)</option><option value="ESP">Španělsko (EUR)</option><option value="SWE">Švédsko (SEK)</option><option value="THA">Thajsko (THB)</option><option value="TWN">Tchaj-wan (TWD)</option><option value="TUR">Turecko (TRY)</option><option value="UKR">Ukrajina (USD)</option><option value="VNM">Vietnam (VND)</option></select></div>
+<div class="fld"><label for="calc-bal">Tvůj zůstatek</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">Kč</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="70" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Zkontroluj částku</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">Ceny jsou aktuální ceny závaží Balanced v obchodě. Aplikace vždy používá živé ceny z tvého obchodu. Na této stránce se nic nekupuje.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Stáhni Balanced z App Storu</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"cs","t":{"check":"Zkontroluj částku","your_balance":"Tvůj zůstatek","enter":"Zadej svůj zůstatek","example":"Příklad: {p}","kg":"{k} kg","total":"Celkem, závaží: {n}","total_tax":"Bez daně, závaží: {n}","from_balance":"Ze zůstatku","from_card":"Z karty","plus_tax":"{p} + daň","card":"Z karty se strhne {p}","card_tax":"Z karty se strhne aspoň {p} plus daň","no_card":"Z karty se nic nestrhne","zero":"Vyvážené. Zbývá {p}","no_plan":"Pro tuto částku není plán","a_tax":"V USA a Kanadě se k ceně přičítá daň. Přesná částka není předem známá, proto se použije jedno závaží větší než zůstatek a zbytek zaplatí karta."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>Jak to funguje</h2>
 <ol class="steps">

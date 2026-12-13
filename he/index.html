@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">נסו עם היתרה שלכם</h2>
+<p>הקלידו את היתרה ובחרו את מדינת החנות שלכם. תראו אילו משקולות לקנות, את המחירים שלהן במטבע שלכם וכמה ישולם בכרטיס. היתרה תמיד מגיעה בדיוק ל־0.</p>
+<form id="calc" class="calcf after" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">מדינת החנות</label>
+<select id="calc-sf" name="sf"><option value="AUS">אוסטרליה (AUD)</option><option value="UKR">אוקראינה (USD)</option><option value="ITA">איטליה (EUR)</option><option value="IDN">אינדונזיה (IDR)</option><option value="USA">ארצות הברית (USD)</option><option value="BRA">ברזיל (BRL)</option><option value="GBR">בריטניה (GBP)</option><option value="DEU">גרמניה (EUR)</option><option value="DNK">דנמרק (DKK)</option><option value="IND">הודו (INR)</option><option value="NLD">הולנד (EUR)</option><option value="HUN">הונגריה (HUF)</option><option value="VNM">וייטנאם (VND)</option><option value="TUR">טורקיה (TRY)</option><option value="TWN">טייוואן (TWD)</option><option value="GRC">יוון (EUR)</option><option value="JPN">יפן (JPY)</option><option value="ISR" selected>ישראל (ILS)</option><option value="MYS">מלזיה (MYR)</option><option value="MEX">מקסיקו (MXN)</option><option value="NOR">נורווגיה (NOK)</option><option value="CHN">סין (CNY)</option><option value="SVN">סלובניה (EUR)</option><option value="SVK">סלובקיה (EUR)</option><option value="ESP">ספרד (EUR)</option><option value="SAU">ערב הסעודית (SAR)</option><option value="POL">פולין (PLN)</option><option value="PRT">פורטוגל (EUR)</option><option value="FIN">פינלנד (EUR)</option><option value="PAK">פקיסטן (PKR)</option><option value="CZE">צ׳כיה (CZK)</option><option value="FRA">צרפת (EUR)</option><option value="KOR">קוריאה הדרומית (KRW)</option><option value="CAN">קנדה (CAD)</option><option value="HRV">קרואטיה (EUR)</option><option value="ROU">רומניה (RON)</option><option value="RUS">רוסיה (RUB)</option><option value="SWE">שוודיה (SEK)</option><option value="THA">תאילנד (THB)</option></select></div>
+<div class="fld"><label for="calc-bal">היתרה שלך</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">₪</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="19.90" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">בדיקת הסכום</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">אלה המחירים הנוכחיים של המשקולות של Balanced בחנות. האפליקציה תמיד משתמשת במחירים העדכניים מהחנות שלכם. בעמוד הזה לא קונים כלום.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">להורדת Balanced מ-App Store</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"he","t":{"check":"בדיקת הסכום","your_balance":"היתרה שלך","enter":"הזנת היתרה שלך","example":"לדוגמה: {p}","kg":"{k} ק\"ג","total":"סה\"כ, משקולות: {n}","total_tax":"לפני מס, משקולות: {n}","from_balance":"מהיתרה","from_card":"מהכרטיס שלך","plus_tax":"{p} + מס","card":"יחויב {p} מהכרטיס שלך","card_tax":"יחויבו לפחות {p} מהכרטיס, ועוד מס","no_card":"לא יחויב כלום מהכרטיס שלך","zero":"מאוזן. נשארו {p}","no_plan":"אין פתרון לסכום הזה","a_tax":"בארה\"ב ובקנדה מוסיפים מס למחיר. הסכום המדויק לא ידוע מראש, ולכן משתמשים במשקולת אחת גדולה מהיתרה, והכרטיס משלם את השאר."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>איך זה עובד</h2>
 <ol class="steps">

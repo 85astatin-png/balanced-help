@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">اپنے بیلنس سے آزمائیں</h2>
+<p>اپنا بیلنس لکھیں اور اپنے اسٹور کا ملک چنیں۔ آپ دیکھیں گے کہ کون سے باٹ خریدنے ہیں، آپ کی کرنسی میں ان کی قیمتیں اور کارڈ سے کتنا جائے گا۔ بیلنس ہمیشہ ٹھیک 0 پر ختم ہوتا ہے۔</p>
+<form id="calc" class="calcf" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">اسٹور کا ملک</label>
+<select id="calc-sf" name="sf"><option value="ITA">اٹلی (EUR)</option><option value="ISR">اسرائیل (ILS)</option><option value="IDN">انڈونیشیا (IDR)</option><option value="AUS">آسٹریلیا (AUD)</option><option value="BRA">برازیل (BRL)</option><option value="IND">بھارت (INR)</option><option value="PAK" selected>پاکستان (PKR)</option><option value="PRT">پرتگال (EUR)</option><option value="POL">پولینڈ (PLN)</option><option value="TWN">تائیوان (TWD)</option><option value="TUR">ترکیہ (TRY)</option><option value="THA">تھائی لینڈ (THB)</option><option value="JPN">جاپان (JPY)</option><option value="DEU">جرمنی (EUR)</option><option value="KOR">جنوبی کوریا (KRW)</option><option value="CZE">چیکیا (CZK)</option><option value="CHN">چین (CNY)</option><option value="DNK">ڈنمارک (DKK)</option><option value="RUS">روس (RUB)</option><option value="ROU">رومانیہ (RON)</option><option value="USA">ریاست ہائے متحدہ امریکہ (USD)</option><option value="SAU">سعودی عرب (SAR)</option><option value="GBR">سلطنت متحدہ (GBP)</option><option value="SVK">سلوواکیہ (EUR)</option><option value="SVN">سلووینیا (EUR)</option><option value="SWE">سویڈن (SEK)</option><option value="FRA">فرانس (EUR)</option><option value="FIN">فن لینڈ (EUR)</option><option value="HRV">کروشیا (EUR)</option><option value="CAN">کینیڈا (CAD)</option><option value="MYS">ملائشیا (MYR)</option><option value="MEX">میکسیکو (MXN)</option><option value="NOR">ناروے (NOK)</option><option value="NLD">نیدر لینڈز (EUR)</option><option value="VNM">ویتنام (VND)</option><option value="ESP">ہسپانیہ (EUR)</option><option value="HUN">ہنگری (HUF)</option><option value="UKR">یوکرین (USD)</option><option value="GRC">یونان (EUR)</option></select></div>
+<div class="fld"><label for="calc-bal">آپ کا بیلنس</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">Rs</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="358" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">رقم چیک کریں</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">یہ اسٹور میں Balanced کے باٹوں کی موجودہ قیمتیں ہیں۔ ایپ ہمیشہ آپ کے اپنے اسٹور کی تازہ قیمتیں استعمال کرتی ہے۔ اس صفحے پر کچھ نہیں خریدا جاتا۔</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">App Store سے Balanced حاصل کریں</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"ur-PK","t":{"check":"رقم چیک کریں","your_balance":"آپ کا بیلنس","enter":"اپنا بیلنس لکھیں","example":"مثال: {p}","kg":"{k} کلو","total":"کل، باٹ: {n}","total_tax":"ٹیکس سے پہلے، باٹ: {n}","from_balance":"بیلنس سے","from_card":"آپ کے کارڈ سے","plus_tax":"{p} + ٹیکس","card":"آپ کے کارڈ سے {p} کٹے گا","card_tax":"کارڈ سے کم از کم {p} کٹے گا، ٹیکس الگ","no_card":"آپ کے کارڈ سے کچھ نہیں کٹے گا","zero":"توازن ہو گیا۔ باقی {p}","no_plan":"اس رقم کے لیے کوئی حل نہیں","a_tax":"امریکہ اور کینیڈا میں قیمت کے اوپر ٹیکس لگتا ہے۔ ٹیکس کی صحیح رقم پہلے معلوم نہیں ہوتی، اس لیے آپ کے بیلنس سے بڑا ایک باٹ استعمال ہوتا ہے اور باقی رقم کارڈ سے کٹتی ہے۔"},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>یہ کیسے کام کرتا ہے</h2>
 <ol class="steps">

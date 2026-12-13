@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Încearcă cu soldul tău</h2>
+<p>Scrie soldul și alege țara magazinului tău. Vezi ce greutăți să cumperi, prețurile lor în moneda ta și cât plătește cardul. Soldul ajunge mereu la exact 0.</p>
+<form id="calc" class="calcf after" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">Țara magazinului</label>
+<select id="calc-sf" name="sf"><option value="SAU">Arabia Saudită (SAR)</option><option value="AUS">Australia (AUD)</option><option value="BRA">Brazilia (BRL)</option><option value="CAN">Canada (CAD)</option><option value="CZE">Cehia (CZK)</option><option value="CHN">China (CNY)</option><option value="KOR">Coreea de Sud (KRW)</option><option value="HRV">Croația (EUR)</option><option value="DNK">Danemarca (DKK)</option><option value="FIN">Finlanda (EUR)</option><option value="FRA">Franța (EUR)</option><option value="DEU">Germania (EUR)</option><option value="GRC">Grecia (EUR)</option><option value="IND">India (INR)</option><option value="IDN">Indonezia (IDR)</option><option value="ISR">Israel (ILS)</option><option value="ITA">Italia (EUR)</option><option value="JPN">Japonia (JPY)</option><option value="MYS">Malaysia (MYR)</option><option value="MEX">Mexic (MXN)</option><option value="NOR">Norvegia (NOK)</option><option value="PAK">Pakistan (PKR)</option><option value="POL">Polonia (PLN)</option><option value="PRT">Portugalia (EUR)</option><option value="GBR">Regatul Unit (GBP)</option><option value="ROU" selected>România (RON)</option><option value="RUS">Rusia (RUB)</option><option value="SVK">Slovacia (EUR)</option><option value="SVN">Slovenia (EUR)</option><option value="ESP">Spania (EUR)</option><option value="USA">Statele Unite ale Americii (USD)</option><option value="SWE">Suedia (SEK)</option><option value="TWN">Taiwan (TWD)</option><option value="THA">Thailanda (THB)</option><option value="TUR">Turcia (TRY)</option><option value="NLD">Țările de Jos (EUR)</option><option value="UKR">Ucraina (USD)</option><option value="HUN">Ungaria (HUF)</option><option value="VNM">Vietnam (VND)</option></select></div>
+<div class="fld"><label for="calc-bal">Soldul tău</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">lei</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="19,47" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Verifică suma</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">Prețurile sunt prețurile actuale ale greutăților Balanced în magazin. Aplicația folosește mereu prețurile la zi din magazinul tău. Pe această pagină nu se cumpără nimic.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Descarcă Balanced din App Store</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"ro","t":{"check":"Verifică suma","your_balance":"Soldul tău","enter":"Scrie-ți soldul","example":"Exemplu: {p}","kg":"{k} kg","total":"Total, greutăți: {n}","total_tax":"Fără taxă, greutăți: {n}","from_balance":"Din sold","from_card":"De pe card","plus_tax":"{p} + taxă","card":"Se iau {p} de pe card","card_tax":"Se iau cel puțin {p} de pe card, plus taxă","no_card":"Nu se ia nimic de pe card","zero":"Echilibrat. Rămân {p}","no_plan":"Nu există plan pentru suma asta","a_tax":"În SUA și Canada taxa se adaugă la preț. Suma exactă nu se știe dinainte, așa că se folosește o greutate mai mare decât soldul, iar restul îl plătește cardul."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>Cum funcționează</h2>
 <ol class="steps">

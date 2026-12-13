@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">Isprobaj sa svojim stanjem</h2>
+<p>Upiši stanje i odaberi zemlju svoje trgovine. Vidjet ćeš koje utege kupiti, njihove cijene u tvojoj valuti i koliko plaća kartica. Stanje uvijek završi na točno 0.</p>
+<form id="calc" class="calcf after" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">Zemlja trgovine</label>
+<select id="calc-sf" name="sf"><option value="AUS">Australija (AUD)</option><option value="BRA">Brazil (BRL)</option><option value="CZE">Češka (CZK)</option><option value="DNK">Danska (DKK)</option><option value="FIN">Finska (EUR)</option><option value="FRA">Francuska (EUR)</option><option value="GRC">Grčka (EUR)</option><option value="HRV" selected>Hrvatska (EUR)</option><option value="IND">Indija (INR)</option><option value="IDN">Indonezija (IDR)</option><option value="ITA">Italija (EUR)</option><option value="ISR">Izrael (ILS)</option><option value="JPN">Japan (JPY)</option><option value="KOR">Južna Koreja (KRW)</option><option value="CAN">Kanada (CAD)</option><option value="CHN">Kina (CNY)</option><option value="HUN">Mađarska (HUF)</option><option value="MYS">Malezija (MYR)</option><option value="MEX">Meksiko (MXN)</option><option value="NLD">Nizozemska (EUR)</option><option value="NOR">Norveška (NOK)</option><option value="DEU">Njemačka (EUR)</option><option value="PAK">Pakistan (PKR)</option><option value="POL">Poljska (PLN)</option><option value="PRT">Portugal (EUR)</option><option value="ROU">Rumunjska (RON)</option><option value="RUS">Rusija (RUB)</option><option value="SAU">Saudijska Arabija (SAR)</option><option value="USA">Sjedinjene Američke Države (USD)</option><option value="SVK">Slovačka (EUR)</option><option value="SVN">Slovenija (EUR)</option><option value="ESP">Španjolska (EUR)</option><option value="SWE">Švedska (SEK)</option><option value="THA">Tajland (THB)</option><option value="TWN">Tajvan (TWD)</option><option value="TUR">Turska (TRY)</option><option value="GBR">Ujedinjeno Kraljevstvo (GBP)</option><option value="UKR">Ukrajina (USD)</option><option value="VNM">Vijetnam (VND)</option></select></div>
+<div class="fld"><label for="calc-bal">Tvoje stanje</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">€</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="5,17" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">Provjeri iznos</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">Cijene su trenutačne cijene Balanced utega u trgovini. Aplikacija uvijek koristi aktualne cijene iz tvoje trgovine. Na ovoj se stranici ništa ne kupuje.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">Preuzmi Balanced s App Storea</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"hr","t":{"check":"Provjeri iznos","your_balance":"Tvoje stanje","enter":"Upiši svoje stanje","example":"Primjer: {p}","kg":"{k} kg","total":"Ukupno, utezi: {n}","total_tax":"Prije poreza, utezi: {n}","from_balance":"Sa stanja","from_card":"S kartice","plus_tax":"{p} + porez","card":"S kartice ide {p}","card_tax":"S kartice ide barem {p} plus porez","no_card":"Ništa ne ide s kartice","zero":"Uravnoteženo. Ostaje {p}","no_plan":"Za taj iznos nema plana","a_tax":"U SAD-u i Kanadi porez se dodaje na cijenu. Točan iznos unaprijed nije poznat, pa se koristi jedan uteg veći od stanja, a ostatak plaća kartica."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>Kako radi</h2>
 <ol class="steps">

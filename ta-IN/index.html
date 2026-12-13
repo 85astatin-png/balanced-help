@@ -113,6 +113,24 @@
 <text x="200" y="112" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="600" font-size="17" fill="#1d2526">0</text>
 </svg>
 </section>
+<section class="card calc" aria-labelledby="calc-h">
+<h2 id="calc-h">உங்கள் இருப்புடன் முயற்சிக்கவும்</h2>
+<p>உங்கள் இருப்பை உள்ளிட்டு உங்கள் ஸ்டோரின் நாட்டைத் தேர்ந்தெடுங்கள். எந்த எடைக்கற்களை வாங்க வேண்டும், உங்கள் நாணயத்தில் அவற்றின் விலை, கார்டிலிருந்து எவ்வளவு போகும் என்பதைப் பார்ப்பீர்கள். இருப்பு எப்போதும் சரியாக 0 இல் முடியும்.</p>
+<form id="calc" class="calcf" action="index.html" method="get" novalidate>
+<div class="fld"><label for="calc-sf">ஸ்டோரின் நாடு</label>
+<select id="calc-sf" name="sf"><option value="USA">அமெரிக்கா (USD)</option><option value="AUS">ஆஸ்திரேலியா (AUD)</option><option value="ITA">இத்தாலி (EUR)</option><option value="IND" selected>இந்தியா (INR)</option><option value="IDN">இந்தோனேசியா (IDR)</option><option value="ISR">இஸ்ரேல் (ILS)</option><option value="UKR">உக்ரைன் (USD)</option><option value="CAN">கனடா (CAD)</option><option value="GRC">கிரீஸ் (EUR)</option><option value="HRV">குரோஷியா (EUR)</option><option value="SAU">சவுதி அரேபியா (SAR)</option><option value="CHN">சீனா (CNY)</option><option value="CZE">செசியா (CZK)</option><option value="DNK">டென்மார்க் (DKK)</option><option value="THA">தாய்லாந்து (THB)</option><option value="TUR">துருக்கியே (TRY)</option><option value="KOR">தென் கொரியா (KRW)</option><option value="TWN">தைவான் (TWD)</option><option value="NOR">நார்வே (NOK)</option><option value="NLD">நெதர்லாந்து (EUR)</option><option value="PAK">பாகிஸ்தான் (PKR)</option><option value="FRA">பிரான்ஸ் (EUR)</option><option value="BRA">பிரேசில் (BRL)</option><option value="FIN">பின்லாந்து (EUR)</option><option value="PRT">போர்ச்சுக்கல் (EUR)</option><option value="POL">போலந்து (PLN)</option><option value="MYS">மலேசியா (MYR)</option><option value="MEX">மெக்சிகோ (MXN)</option><option value="GBR">யுனைடெட் கிங்டம் (GBP)</option><option value="RUS">ரஷ்யா (RUB)</option><option value="ROU">ருமேனியா (RON)</option><option value="VNM">வியட்நாம் (VND)</option><option value="JPN">ஜப்பான் (JPY)</option><option value="DEU">ஜெர்மனி (EUR)</option><option value="ESP">ஸ்பெயின் (EUR)</option><option value="SVK">ஸ்லோவாகியா (EUR)</option><option value="SVN">ஸ்லோவேனியா (EUR)</option><option value="SWE">ஸ்வீடன் (SEK)</option><option value="HUN">ஹங்கேரி (HUF)</option></select></div>
+<div class="fld"><label for="calc-bal">உன் பேலன்ஸ்</label>
+<div class="amt"><span id="calc-cur" aria-hidden="true">₹</span><input id="calc-bal" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" dir="ltr" value="" placeholder="199" aria-describedby="calc-err"></div></div>
+<button class="btn go" type="submit">தொகையைப் பார்</button>
+<p id="calc-err" class="perr" role="alert" hidden></p>
+</form>
+<div id="calc-out" class="pout" aria-live="polite"></div>
+<p class="note">இவை ஸ்டோரில் Balanced எடைக்கற்களின் தற்போதைய விலைகள். ஆப் எப்போதும் உங்கள் சொந்த ஸ்டோரின் நேரடி விலைகளையே பயன்படுத்தும். இந்தப் பக்கத்தில் எதுவும் வாங்கப்படுவதில்லை.</p>
+<p class="cta"><a class="btn" href="https://apps.apple.com/app/id6843464485">App Store-இல் Balanced பெறுங்கள்</a></p>
+<script type="application/json" id="calc-cfg">{"lang":"ta-IN","t":{"check":"தொகையைப் பார்","your_balance":"உன் பேலன்ஸ்","enter":"பேலன்ஸை எழுது","example":"உதாரணம்: {p}","kg":"{k} கிலோ","total":"மொத்த எடைக்கற்கள்: {n}","total_tax":"வரிக்கு முன், எடைக்கற்கள்: {n}","from_balance":"பேலன்ஸில் இருந்து","from_card":"கார்டில் இருந்து","plus_tax":"{p} + வரி","card":"கார்டில் இருந்து {p} எடுக்கும்","card_tax":"கார்டில் இருந்து குறைந்தது {p} எடுக்கும், வரியும் சேரும்","no_card":"கார்டில் இருந்து எதுவும் எடுக்காது","zero":"சமம். மீதி {p}","no_plan":"இந்தத் தொகைக்கு வழியில்லை","a_tax":"அமெரிக்கா, கனடாவில் விலையுடன் வரி சேரும். வரி முன்கூட்டியே சரியாகத் தெரியாது, அதனால் பேலன்ஸை விடப் பெரிய ஒரு எடைக்கல் பயன்படும், மீதி கார்டில் இருந்து எடுக்கப்படும்."},"a2":{"US":"USA","TR":"TUR","DE":"DEU","JP":"JPN","ID":"IDN","GB":"GBR","AU":"AUS","CA":"CAN","FR":"FRA","ES":"ESP","MX":"MEX","IT":"ITA","BR":"BRA","PT":"PRT","NL":"NLD","RU":"RUS","UA":"UKR","PL":"POL","CZ":"CZE","SK":"SVK","RO":"ROU","HU":"HUN","HR":"HRV","SI":"SVN","SE":"SWE","DK":"DNK","NO":"NOR","FI":"FIN","GR":"GRC","SA":"SAU","IL":"ISR","PK":"PAK","IN":"IND","TH":"THA","VN":"VNM","MY":"MYS","KR":"KOR","CN":"CHN","TW":"TWN"},"fixed":false}</script>
+<script type="module" src="../assets/calc.js"></script>
+</section>
+
 <section class="card">
 <h2>எப்படி வேலை செய்கிறது</h2>
 <ol class="steps">
